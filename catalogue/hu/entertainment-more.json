@@ -1,0 +1,1120 @@
+{"schemaVersion": 1, "country": "HU", "updatedOn": "2026-12-23", "services": [
+{
+ "serviceId": "crunchyroll",
+ "name": "Crunchyroll",
+ "aliases": [],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.crunchyroll.com/",
+ "cancelUrl": "https://www.crunchyroll.com/account/membership",
+ "signupUrl": "https://www.crunchyroll.com/premium",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "filmio",
+ "name": "Filmio",
+ "aliases": [],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://filmio.hu/",
+ "cancelUrl": "https://filmio.hu/profil",
+ "signupUrl": "https://filmio.hu/elofizetes",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "cinego",
+ "name": "Cinego",
+ "aliases": [],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.cinego.hu/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "mubi",
+ "name": "MUBI",
+ "aliases": [],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://mubi.com/",
+ "cancelUrl": "https://mubi.com/subscription",
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "dazn",
+ "name": "DAZN",
+ "aliases": [],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.dazn.com/en-DE/welcome",
+ "cancelUrl": "https://www.dazn.com/myaccount",
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "paramount-plus",
+ "name": "Paramount+",
+ "aliases": [
+  "Paramount Plus"
+ ],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.paramountplus.com/",
+ "cancelUrl": "https://www.paramountplus.com/account/",
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "viaplay",
+ "name": "Viaplay",
+ "aliases": [],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://viaplay.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "joyn",
+ "name": "Joyn PLUS+",
+ "aliases": [
+  "Joyn"
+ ],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.joyn.de/",
+ "cancelUrl": null,
+ "signupUrl": "https://www.joyn.de/plus",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "wow",
+ "name": "WOW",
+ "aliases": [
+  "Sky WOW"
+ ],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.wowtv.de/",
+ "cancelUrl": "https://www.wowtv.de/login",
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "now",
+ "name": "NOW",
+ "aliases": [
+  "NOW TV",
+  "Sky NOW"
+ ],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.nowtv.com/",
+ "cancelUrl": "https://account.nowtv.com/",
+ "signupUrl": "https://www.nowtv.com/membership",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "itvx",
+ "name": "ITVX Premium",
+ "aliases": [
+  "ITVX"
+ ],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.itv.com/",
+ "cancelUrl": "https://www.itv.com/watch/user/signin",
+ "signupUrl": "https://www.itv.com/watch/itvx-premium",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "twitch",
+ "name": "Twitch",
+ "aliases": [
+  "Twitch Turbo"
+ ],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.twitch.tv/",
+ "cancelUrl": "https://www.twitch.tv/subscriptions",
+ "signupUrl": "https://www.twitch.tv/turbo",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "plex",
+ "name": "Plex Pass",
+ "aliases": [
+  "Plex"
+ ],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.plex.tv/",
+ "cancelUrl": "https://app.plex.tv/desktop/#!/settings/account",
+ "signupUrl": "https://www.plex.tv/plans/",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "f1-tv",
+ "name": "F1 TV",
+ "aliases": [
+  "F1TV"
+ ],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://f1tv.formula1.com/",
+ "cancelUrl": "https://account.formula1.com/",
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "nba-league-pass",
+ "name": "NBA League Pass",
+ "aliases": [
+  "NBA"
+ ],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.nba.com/watch/league-pass-stream",
+ "cancelUrl": "https://www.nba.com/account",
+ "signupUrl": "https://www.nba.com/league-pass-purchase",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "canal-plus",
+ "name": "CANAL+",
+ "aliases": [
+  "Canal Plus",
+  "Direct One"
+ ],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://elofizetek.canalplus.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "videoland",
+ "name": "Videoland",
+ "aliases": [],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.videoland.com/",
+ "cancelUrl": null,
+ "signupUrl": "https://www.videoland.com/nl/",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "movistar-plus",
+ "name": "Movistar Plus+",
+ "aliases": [],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.movistarplus.es/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "player-pl",
+ "name": "Player",
+ "aliases": [
+  "Player.pl"
+ ],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://player.pl/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "zattoo",
+ "name": "Zattoo",
+ "aliases": [],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://zattoo.com/",
+ "cancelUrl": "https://zattoo.com/account",
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "magentatv",
+ "name": "MagentaTV",
+ "aliases": [],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.telekom.de/magenta-tv",
+ "cancelUrl": "https://www.telekom.de/kundencenter",
+ "signupUrl": "https://www.telekom.de/magenta-tv",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "rakuten-tv",
+ "name": "Rakuten TV",
+ "aliases": [],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.rakuten.tv/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "discovery-plus",
+ "name": "discovery+",
+ "aliases": [
+  "Discovery Plus"
+ ],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.discoveryplus.com/",
+ "cancelUrl": "https://auth.discoveryplus.com/account",
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "soundcloud",
+ "name": "SoundCloud Go",
+ "aliases": [
+  "SoundCloud"
+ ],
+ "category": "music",
+ "simpleIcon": null,
+ "website": "https://soundcloud.com/",
+ "cancelUrl": null,
+ "signupUrl": "https://checkout.soundcloud.com/go",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "amazon-music",
+ "name": "Amazon Music Unlimited",
+ "aliases": [
+  "Amazon Music"
+ ],
+ "category": "music",
+ "simpleIcon": null,
+ "website": "https://music.amazon.com/",
+ "cancelUrl": "https://www.amazon.com/music/settings",
+ "signupUrl": "https://www.amazon.com/music/unlimited",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "qobuz",
+ "name": "Qobuz",
+ "aliases": [],
+ "category": "music",
+ "simpleIcon": null,
+ "website": "https://www.qobuz.com/",
+ "cancelUrl": null,
+ "signupUrl": "https://www.qobuz.com/us-en/music/streaming/offers",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "podimo",
+ "name": "Podimo",
+ "aliases": [],
+ "category": "music",
+ "simpleIcon": null,
+ "website": "https://podimo.com/",
+ "cancelUrl": "https://podimo.com/en/account",
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "tunein",
+ "name": "TuneIn Premium",
+ "aliases": [
+  "TuneIn"
+ ],
+ "category": "music",
+ "simpleIcon": null,
+ "website": "https://tunein.com/",
+ "cancelUrl": "https://tunein.com/account/",
+ "signupUrl": "https://tunein.com/subscribe/",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "suno",
+ "name": "Suno",
+ "aliases": [],
+ "category": "music",
+ "simpleIcon": null,
+ "website": "https://suno.com/",
+ "cancelUrl": null,
+ "signupUrl": "https://suno.com/pricing",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "ultimate-guitar",
+ "name": "Ultimate Guitar Pro",
+ "aliases": [
+  "Ultimate Guitar"
+ ],
+ "category": "music",
+ "simpleIcon": null,
+ "website": "https://www.ultimate-guitar.com/",
+ "cancelUrl": null,
+ "signupUrl": "https://www.ultimate-guitar.com/pro/",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "apple-arcade",
+ "name": "Apple Arcade",
+ "aliases": [],
+ "category": "gaming",
+ "simpleIcon": null,
+ "website": "https://www.apple.com/apple-arcade/",
+ "cancelUrl": "https://apps.apple.com/account/subscriptions",
+ "signupUrl": null,
+ "helpUrl": "https://support.apple.com/en-us/118428",
+ "steps": {
+  "en": [
+   "On your iPhone or iPad, open Settings and tap your name.",
+   "Tap Subscriptions, then the subscription.",
+   "Tap Cancel Subscription. If there is no such button, it is already cancelled."
+  ],
+  "hu": [
+   "iPhone-on vagy iPaden nyisd meg a Beállításokat, és koppints a nevedre.",
+   "Koppints az Előfizetések pontra, majd az előfizetésre.",
+   "Koppints az Előfizetés lemondása gombra. Ha nincs ilyen gomb, már le van mondva."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-23",
+ "plans": []
+},
+{
+ "serviceId": "google-play-pass",
+ "name": "Google Play Pass",
+ "aliases": [
+  "Play Pass"
+ ],
+ "category": "gaming",
+ "simpleIcon": null,
+ "website": "https://play.google.com/about/play-pass/",
+ "cancelUrl": "https://play.google.com/store/account/subscriptions",
+ "signupUrl": null,
+ "helpUrl": "https://support.google.com/googleplay/answer/7018481?hl=en",
+ "steps": {
+  "en": [
+   "On your Android phone, open your subscriptions in Google Play.",
+   "Choose the subscription and tap Cancel subscription.",
+   "Follow the instructions. Removing the app does not cancel it."
+  ],
+  "hu": [
+   "Android telefonodon nyisd meg a Google Play előfizetéseidet.",
+   "Válaszd ki az előfizetést, és koppints az Előfizetés lemondása gombra.",
+   "Kövesd az utasításokat. Az alkalmazás törlése nem mondja le."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-23",
+ "plans": []
+},
+{
+ "serviceId": "ubisoft-plus",
+ "name": "Ubisoft+",
+ "aliases": [
+  "Ubisoft Plus"
+ ],
+ "category": "gaming",
+ "simpleIcon": null,
+ "website": "https://store.ubisoft.com/ie/ubisoftplus",
+ "cancelUrl": "https://account.ubisoft.com/",
+ "signupUrl": "https://store.ubisoft.com/ie/ubisoftplus",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "humble-choice",
+ "name": "Humble Choice",
+ "aliases": [
+  "Humble Bundle"
+ ],
+ "category": "gaming",
+ "simpleIcon": null,
+ "website": "https://www.humblebundle.com/membership",
+ "cancelUrl": "https://www.humblebundle.com/user/settings",
+ "signupUrl": "https://www.humblebundle.com/membership",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "world-of-warcraft",
+ "name": "World of Warcraft",
+ "aliases": [],
+ "category": "gaming",
+ "simpleIcon": null,
+ "website": "https://worldofwarcraft.blizzard.com/",
+ "cancelUrl": "https://account.battle.net/",
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "ffxiv",
+ "name": "Final Fantasy XIV",
+ "aliases": [
+  "FFXIV"
+ ],
+ "category": "gaming",
+ "simpleIcon": null,
+ "website": "https://www.finalfantasyxiv.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "minecraft-realms",
+ "name": "Minecraft Realms",
+ "aliases": [
+  "Realms Plus"
+ ],
+ "category": "gaming",
+ "simpleIcon": null,
+ "website": "https://www.minecraft.net/en-us/realms",
+ "cancelUrl": "https://account.microsoft.com/services",
+ "signupUrl": "https://www.minecraft.net/en-us/realms",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "roblox",
+ "name": "Roblox Premium",
+ "aliases": [
+  "Roblox"
+ ],
+ "category": "gaming",
+ "simpleIcon": null,
+ "website": "https://www.roblox.com/",
+ "cancelUrl": "https://www.roblox.com/my/account#!/subscriptions",
+ "signupUrl": "https://www.roblox.com/premium/membership",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "gta-plus",
+ "name": "GTA+",
+ "aliases": [
+  "GTA Plus"
+ ],
+ "category": "gaming",
+ "simpleIcon": null,
+ "website": "https://www.rockstargames.com/gta-plus",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "amazon-luna",
+ "name": "Amazon Luna",
+ "aliases": [],
+ "category": "gaming",
+ "simpleIcon": null,
+ "website": "https://luna.amazon.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "boosteroid",
+ "name": "Boosteroid",
+ "aliases": [],
+ "category": "gaming",
+ "simpleIcon": null,
+ "website": "https://boosteroid.com/",
+ "cancelUrl": "https://cloud.boosteroid.com/profile",
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "shadow-pc",
+ "name": "Shadow PC",
+ "aliases": [],
+ "category": "gaming",
+ "simpleIcon": null,
+ "website": "https://shadow.tech/",
+ "cancelUrl": null,
+ "signupUrl": "https://shadow.tech/us/shadowpc/offers",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "storytel",
+ "name": "Storytel",
+ "aliases": [],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.storytel.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "voiz",
+ "name": "Voiz",
+ "aliases": [
+  "Voiz FM"
+ ],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://voiz.hu/",
+ "cancelUrl": "https://voiz.hu/auth/login",
+ "signupUrl": "https://voiz.hu/subscription-flow/bundles?bundleId=12MONTHSPLUS",
+ "helpUrl": "https://voiz.hu/gyik",
+ "steps": {
+  "en": [
+   "In Voiz's questions and answers, open the link for cancelling and sign in.",
+   "Cancel your subscription there. If it does not work, write to them through voiz.hu/kapcsolat."
+  ],
+  "hu": [
+   "A Voiz gyakori kérdései között nyisd meg a lemondás linkjét, és jelentkezz be.",
+   "Ott mondd le az előfizetést. Ha nem sikerül, írj nekik a voiz.hu/kapcsolat oldalon."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-23",
+ "plans": []
+},
+{
+ "serviceId": "everand",
+ "name": "Everand",
+ "aliases": [
+  "Scribd"
+ ],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.everand.com/",
+ "cancelUrl": "https://www.everand.com/your-account",
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "nextory",
+ "name": "Nextory",
+ "aliases": [],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://nextory.com/",
+ "cancelUrl": null,
+ "signupUrl": "https://nextory.com/",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "substack",
+ "name": "Substack",
+ "aliases": [],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://substack.com/",
+ "cancelUrl": "https://substack.com/settings",
+ "signupUrl": "https://substack.com/",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "readly",
+ "name": "Readly",
+ "aliases": [],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.readly.com/",
+ "cancelUrl": null,
+ "signupUrl": "https://readly.com/",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "portfolio-signature",
+ "name": "Portfolio Signature",
+ "aliases": [
+  "Portfolio"
+ ],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.portfolio.hu/",
+ "cancelUrl": "https://profil.portfolio.hu/",
+ "signupUrl": "https://profil.portfolio.hu/elofizetes/csomagok",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "valasz-online",
+ "name": "Válasz Online",
+ "aliases": [],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.valaszonline.hu/",
+ "cancelUrl": null,
+ "signupUrl": "https://www.valaszonline.hu/tamogatas/",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "qubit",
+ "name": "Qubit+",
+ "aliases": [
+  "Qubit"
+ ],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://qubit.hu/",
+ "cancelUrl": null,
+ "signupUrl": "https://qubit.hu/qplusz",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "nepszava",
+ "name": "Népszava",
+ "aliases": [],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://nepszava.hu/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "magyar-narancs",
+ "name": "Magyar Narancs",
+ "aliases": [
+  "Narancs"
+ ],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://magyarnarancs.hu/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "24-hu",
+ "name": "24.hu",
+ "aliases": [],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://24.hu/",
+ "cancelUrl": "https://extra.24.hu/elofizeteseim/",
+ "signupUrl": "https://extra.24.hu/elofizetes-csomagajanlatok",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "washington-post",
+ "name": "The Washington Post",
+ "aliases": [],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.washingtonpost.com/",
+ "cancelUrl": "https://www.washingtonpost.com/my-post/",
+ "signupUrl": "https://subscribe.washingtonpost.com/",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "guardian",
+ "name": "The Guardian",
+ "aliases": [
+  "Guardian"
+ ],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.theguardian.com/",
+ "cancelUrl": "https://manage.theguardian.com/",
+ "signupUrl": "https://support.theguardian.com/",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "spiegel",
+ "name": "SPIEGEL+",
+ "aliases": [
+  "Der Spiegel"
+ ],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.spiegel.de/",
+ "cancelUrl": null,
+ "signupUrl": "https://abo.spiegel.de/",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "chess-com",
+ "name": "Chess.com",
+ "aliases": [],
+ "category": "gaming",
+ "simpleIcon": null,
+ "website": "https://www.chess.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "fortnite-crew",
+ "name": "Fortnite Crew",
+ "aliases": [
+  "Fortnite"
+ ],
+ "category": "gaming",
+ "simpleIcon": null,
+ "website": "https://www.fortnite.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "voyo",
+ "name": "Voyo",
+ "aliases": [],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://voyo.protv.ro/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "filmbox",
+ "name": "FilmBox+",
+ "aliases": [
+  "FilmBox"
+ ],
+ "category": "video",
+ "simpleIcon": null,
+ "website": "https://www.filmboxplus.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "kobo-plus",
+ "name": "Kobo Plus",
+ "aliases": [
+  "Kobo"
+ ],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.kobo.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "medium",
+ "name": "Medium",
+ "aliases": [],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://medium.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "pressreader",
+ "name": "PressReader",
+ "aliases": [],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.pressreader.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "marvel-unlimited",
+ "name": "Marvel Unlimited",
+ "aliases": [],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.marvel.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "blinkist",
+ "name": "Blinkist",
+ "aliases": [],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.blinkist.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "economist",
+ "name": "The Economist",
+ "aliases": [
+  "Economist"
+ ],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.economist.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "new-york-times",
+ "name": "The New York Times",
+ "aliases": [
+  "NYTimes",
+  "NYT"
+ ],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.nytimes.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "financial-times",
+ "name": "Financial Times",
+ "aliases": [
+  "FT"
+ ],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.ft.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "wsj",
+ "name": "The Wall Street Journal",
+ "aliases": [
+  "WSJ"
+ ],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://wsj.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "bloomberg",
+ "name": "Bloomberg",
+ "aliases": [],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.bloomberg.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "zeit",
+ "name": "DIE ZEIT",
+ "aliases": [
+  "ZEIT+"
+ ],
+ "category": "reading",
+ "simpleIcon": null,
+ "website": "https://www.zeit.de/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+}
+]}

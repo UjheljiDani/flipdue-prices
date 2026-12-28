@@ -1,0 +1,164 @@
+{
+ "note": "TEST ONLY. Never put these public keys in the app.",
+ "testOnlyTrustedKeys": [
+  "UkXFfV0PNG01WuJjVbGyjgcYfSsT6BTxBnieY7417Eg=",
+  "b/Kdae01RiBGAio4UEH+dKyZIkzTxvfm8tikhkPbOZY="
+ ],
+ "cases": [
+  {
+   "name": "valid",
+   "file": "valid.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "ok"
+  },
+  {
+   "name": "valid and newer than the last",
+   "file": "valid.pricelist",
+   "now": 1800003600,
+   "lastVersion": 1799999999,
+   "expect": "ok"
+  },
+  {
+   "name": "signed with the next key",
+   "file": "next-key.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "ok"
+  },
+  {
+   "name": "changed byte",
+   "file": "changed-byte.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "badSignature"
+  },
+  {
+   "name": "wrong key",
+   "file": "wrong-key.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "unknownKey"
+  },
+  {
+   "name": "wrong key claiming to be trusted",
+   "file": "wrong-key-claiming-trusted.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "badSignature"
+  },
+  {
+   "name": "older version",
+   "file": "valid.pricelist",
+   "now": 1800003600,
+   "lastVersion": 1800000001,
+   "expect": "notNewer"
+  },
+  {
+   "name": "same version again",
+   "file": "valid.pricelist",
+   "now": 1800003600,
+   "lastVersion": 1800000000,
+   "expect": "notNewer"
+  },
+  {
+   "name": "expired",
+   "file": "valid.pricelist",
+   "now": 1803888000,
+   "lastVersion": null,
+   "expect": "expired"
+  },
+  {
+   "name": "stored list, read after expiry",
+   "file": "valid.pricelist",
+   "now": 1803974400,
+   "lastVersion": null,
+   "expect": "ok",
+   "allowExpired": true
+  },
+  {
+   "name": "version far ahead of the clock",
+   "file": "valid.pricelist",
+   "now": 1799913599,
+   "lastVersion": null,
+   "expect": "fromFuture"
+  },
+  {
+   "name": "cut off",
+   "file": "cut-off.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "badSignature"
+  },
+  {
+   "name": "cut off in the first line",
+   "file": "cut-off-header.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "badFile"
+  },
+  {
+   "name": "empty file",
+   "file": "empty.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "badFile"
+  },
+  {
+   "name": "signature written in another way",
+   "file": "odd-base64.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "badFile"
+  },
+  {
+   "name": "signed, but not a price list",
+   "file": "not-a-price-list.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "badContents"
+  },
+  {
+   "name": "expiry too far ahead",
+   "file": "lives-too-long.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "badContents"
+  },
+  {
+   "name": "version written as text",
+   "file": "version-not-a-number.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "badContents"
+  },
+  {
+   "name": "no catalogues",
+   "file": "no-catalogues.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "badContents"
+  },
+  {
+   "name": "hidden logos",
+   "file": "hidden-logos.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "ok"
+  },
+  {
+   "name": "hidden logos that are not ids",
+   "file": "hidden-logos-not-ids.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "badContents"
+  },
+  {
+   "name": "hidden logos that are not a list",
+   "file": "hidden-logos-not-a-list.pricelist",
+   "now": 1800003600,
+   "lastVersion": null,
+   "expect": "badContents"
+  }
+ ]
+}

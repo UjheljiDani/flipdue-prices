@@ -1,0 +1,2 @@
+pricelist1 dd5976a27d346c11 1IdgZeYmoJNNhJfSTCh5oP/fnfin1hSMRIv3Zxlq2lIGv5mKi7aCWWNPLoe9MVg3OYiKVGuDrxUKwtMu8gI+AA==
+{"type":"price-list","version":1800000000,"expiresAt":1803888000,"catalogues":[{"schemaVersion":1,"country":"HU","updatedOn":"2027-01-15","services":[{"serviceId":"test-only","name":"Teszt szolgáltatás","plans":[]}]}],"hiddenLogos":"test-only"}

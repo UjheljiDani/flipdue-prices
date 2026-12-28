@@ -1,0 +1,1373 @@
+{
+ "schemaVersion": 1,
+ "country": "HU",
+ "updatedOn": "2026-12-28",
+ "services": [
+  {
+   "serviceId": "netflix",
+   "name": "Netflix",
+   "aliases": [
+    "Netflix Hungary"
+   ],
+   "category": "video",
+   "simpleIcon": "netflix",
+   "website": "https://www.netflix.com/",
+   "cancelUrl": "https://www.netflix.com/cancelplan",
+   "signupUrl": "https://www.netflix.com/",
+   "helpUrl": "https://help.netflix.com/hu/node/407",
+   "steps": {
+    "en": [
+     "Open the Manage membership page and sign in.",
+     "Choose Cancel membership.",
+     "Confirm with Finish cancellation."
+    ],
+    "hu": [
+     "Nyisd meg az Előfizetés kezelése oldalt, és jelentkezz be.",
+     "Válaszd az Előfizetés lemondása lehetőséget.",
+     "Erősítsd meg a Lemondás véglegesítése gombbal."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": [
+    {
+     "planId": "netflix-basic",
+     "name": "Basic",
+     "amountMinor": 319000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://help.netflix.com/hu/node/24926/hu",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "netflix-standard",
+     "name": "Standard",
+     "amountMinor": 449000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://help.netflix.com/hu/node/24926/hu",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "netflix-premium",
+     "name": "Premium",
+     "amountMinor": 569000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://help.netflix.com/hu/node/24926/hu",
+     "checkedOn": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "serviceId": "hbo-max",
+   "name": "HBO Max",
+   "aliases": [
+    "Max"
+   ],
+   "category": "video",
+   "simpleIcon": "hbomax",
+   "website": "https://www.hbomax.com/hu/hu",
+   "cancelUrl": "https://hbomax.com/subscription",
+   "signupUrl": "https://www.hbomax.com/hu/hu",
+   "helpUrl": "https://help.hbomax.com/hu-hu/answer/detail/000002526",
+   "steps": {
+    "en": [
+     "Sign in at HBOMax.com/subscription and check who bills you.",
+     "If HBO Max bills you, choose Cancel subscription and confirm.",
+     "If another company bills you, cancel with that company."
+    ],
+    "hu": [
+     "Jelentkezz be az HBOMax.com/subscription oldalon, és nézd meg, ki számláz.",
+     "Ha az HBO Max számláz, válaszd az Előfizetés lemondása lehetőséget, és erősítsd meg.",
+     "Ha más cég számláz, annál a cégnél mondd le."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": [
+    {
+     "planId": "hbo-max-standard",
+     "name": "Standard",
+     "amountMinor": 349000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.hbomax.com/hu/hu",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "hbo-max-premium",
+     "name": "Premium",
+     "amountMinor": 459000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.hbomax.com/hu/hu",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "hbo-max-standard-year",
+     "name": "Standard (yearly)",
+     "amountMinor": 3490000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.hbomax.com/hu/hu",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "hbo-max-premium-year",
+     "name": "Premium (yearly)",
+     "amountMinor": 4590000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.hbomax.com/hu/hu",
+     "checkedOn": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "serviceId": "disney-plus",
+   "name": "Disney+",
+   "aliases": [
+    "Disney Plus"
+   ],
+   "category": "video",
+   "simpleIcon": null,
+   "website": "https://www.disneyplus.com/hu-hu",
+   "cancelUrl": "https://www.disneyplus.com/account",
+   "signupUrl": "https://www.disneyplus.com/hu-hu",
+   "helpUrl": "https://help.disneyplus.com/hu/article/disneyplus-account-management-faq",
+   "steps": {
+    "en": [
+     "Open your Disney+ Account page on the web or in the mobile app.",
+     "Go to the Subscription section and cancel there."
+    ],
+    "hu": [
+     "Nyisd meg a Disney+ fiókod oldalát a weben vagy a mobilappban.",
+     "Lépj az Előfizetés részhez, és ott mondd le."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": [
+    {
+     "planId": "disney-plus-standard",
+     "name": "Standard",
+     "amountMinor": 299000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://help.disneyplus.com/hu/article/disneyplus-price",
+     "checkedOn": "2026-12-22"
+    },
+    {
+     "planId": "disney-plus-premium",
+     "name": "Premium",
+     "amountMinor": 489000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://help.disneyplus.com/hu/article/disneyplus-price",
+     "checkedOn": "2026-12-22"
+    },
+    {
+     "planId": "disney-plus-standard-year",
+     "name": "Standard (yearly)",
+     "amountMinor": 2990000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://help.disneyplus.com/hu/article/disneyplus-price",
+     "checkedOn": "2026-12-22"
+    },
+    {
+     "planId": "disney-plus-premium-year",
+     "name": "Premium (yearly)",
+     "amountMinor": 4890000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://help.disneyplus.com/hu/article/disneyplus-price",
+     "checkedOn": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "serviceId": "skyshowtime",
+   "name": "SkyShowtime",
+   "aliases": [
+    "Sky Showtime"
+   ],
+   "category": "video",
+   "simpleIcon": null,
+   "website": "https://www.skyshowtime.com/hu",
+   "cancelUrl": "https://www.skyshowtime.com/hu/account/plans",
+   "signupUrl": "https://www.skyshowtime.com/hu/plans",
+   "helpUrl": "https://www.skyshowtime.com/hu/plans",
+   "steps": {
+    "en": [
+     "Sign in and open the My account menu.",
+     "Choose Cancel subscription and follow the instructions."
+    ],
+    "hu": [
+     "Jelentkezz be, és nyisd meg a Fiókom menüt.",
+     "Kattints az Előfizetés lemondása gombra, és kövesd az utasításokat."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": [
+    {
+     "planId": "skyshowtime-standard-ads",
+     "name": "Standard with ads",
+     "amountMinor": 259000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.skyshowtime.com/hu/plans",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "skyshowtime-standard",
+     "name": "Standard",
+     "amountMinor": 319000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.skyshowtime.com/hu/plans",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "skyshowtime-premium",
+     "name": "Premium",
+     "amountMinor": 439000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.skyshowtime.com/hu/plans",
+     "checkedOn": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "serviceId": "amazon-prime-video",
+   "name": "Amazon Prime Video",
+   "aliases": [
+    "Prime Video"
+   ],
+   "category": "video",
+   "simpleIcon": null,
+   "website": "https://www.primevideo.com/",
+   "cancelUrl": "https://www.primevideo.com/settings",
+   "signupUrl": null,
+   "helpUrl": "https://www.primevideo.com/help?nodeId=GWGDSNXVPJ93UW5V",
+   "steps": {
+    "en": [
+     "Open Account & Settings, then the Your Account tab.",
+     "For Prime Video only, choose End Subscription. For Amazon Prime, choose Edit on Amazon.",
+     "If another company bills you, cancel with that company."
+    ],
+    "hu": [
+     "Nyisd meg a Fiók és beállítások (Account & Settings) oldalt, majd a Fiókod (Your Account) fület.",
+     "Csak Prime Video esetén válaszd az End Subscription, Amazon Prime esetén az Edit on Amazon lehetőséget.",
+     "Ha más cég számláz, annál a cégnél mondd le."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": []
+  },
+  {
+   "serviceId": "apple-tv",
+   "name": "Apple TV",
+   "aliases": [
+    "Apple TV+",
+    "Apple TV Plus"
+   ],
+   "category": "video",
+   "simpleIcon": "appletv",
+   "website": "https://www.apple.com/hu/apple-tv/",
+   "cancelUrl": "https://apps.apple.com/account/subscriptions",
+   "signupUrl": "https://www.apple.com/hu/apple-tv/",
+   "helpUrl": "https://support.apple.com/hu-hu/118428",
+   "steps": {
+    "en": [
+     "If Google Play bills you, cancel in the Google Play app.",
+     "If Apple bills you, sign in at account.apple.com and follow the instructions there.",
+     "Or on an iPhone: Settings, your name, Subscriptions, choose it, Cancel Subscription."
+    ],
+    "hu": [
+     "Ha a Google Play számláz, a Google Play appban mondd le.",
+     "Ha az Apple számláz, lépj be az account.apple.com oldalon, és kövesd az ottani utasításokat.",
+     "Vagy iPhone-on: Beállítások, a neved, Előfizetések, válaszd ki, majd Előfizetés törlése."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": [
+    {
+     "planId": "apple-tv-monthly",
+     "name": "Apple TV",
+     "amountMinor": 279000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.apple.com/hu/apple-tv/",
+     "checkedOn": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "serviceId": "rtl-plus",
+   "name": "RTL+",
+   "aliases": [
+    "RTL+ Magyarország",
+    "RTL Plusz",
+    "RTL+ Premium"
+   ],
+   "category": "video",
+   "simpleIcon": "rtl",
+   "website": "https://www.rtlplusz.hu/",
+   "cancelUrl": null,
+   "signupUrl": "https://www.rtlplusz.hu/premium",
+   "helpUrl": "https://www.rtlplusz.hu/premium",
+   "steps": {
+    "en": [
+     "Sign in to your RTL+ account.",
+     "Cancel there. For a yearly plan, do it at least 24 hours before it renews."
+    ],
+    "hu": [
+     "Jelentkezz be az RTL+ fiókodba.",
+     "Ott mondd le. Éves csomagnál legalább 24 órával a megújulás előtt."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": [
+    {
+     "planId": "rtl-plus-premium",
+     "name": "Premium",
+     "amountMinor": 349000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://rtl.hu/ugyfelszolgalat/elerheto-csomagjaink?tema=rtl-premium",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "rtl-plus-premium-year",
+     "name": "Premium (yearly)",
+     "amountMinor": 3141000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://rtl.hu/ugyfelszolgalat/elerheto-csomagjaink?tema=rtl-premium",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "rtl-plus-premium-ads",
+     "name": "Premium with ads",
+     "amountMinor": 299000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://rtl.hu/ugyfelszolgalat/elerheto-csomagjaink?tema=rtl-premium",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "rtl-plus-premium-ads-year",
+     "name": "Premium with ads (yearly)",
+     "amountMinor": 2691000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://rtl.hu/ugyfelszolgalat/elerheto-csomagjaink?tema=rtl-premium",
+     "checkedOn": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "serviceId": "tv2-play",
+   "name": "TV2 Play",
+   "aliases": [
+    "TV2 Play Prémium",
+    "TV2 Play Zéró"
+   ],
+   "category": "video",
+   "simpleIcon": null,
+   "website": "https://tv2play.hu/",
+   "cancelUrl": null,
+   "signupUrl": null,
+   "helpUrl": null,
+   "steps": null,
+   "stepsCheckedOn": null,
+   "plans": []
+  },
+  {
+   "serviceId": "youtube-premium",
+   "name": "YouTube Premium",
+   "aliases": [
+    "YouTube",
+    "YouTube Premium Lite"
+   ],
+   "category": "video",
+   "simpleIcon": "youtube",
+   "website": "https://www.youtube.com/premium",
+   "cancelUrl": "https://www.youtube.com/paid_memberships",
+   "signupUrl": "https://www.youtube.com/premium",
+   "helpUrl": "https://support.google.com/youtube/answer/6308278?hl=hu",
+   "steps": {
+    "en": [
+     "Open youtube.com/paid_memberships.",
+     "Choose Manage membership, then Deactivate.",
+     "Continue, pick a reason and confirm the cancellation."
+    ],
+    "hu": [
+     "Nyisd meg a youtube.com/paid_memberships oldalt.",
+     "Kattints a Tagság kezelése, majd az Inaktiválás gombra.",
+     "Folytasd, válassz indokot, és erősítsd meg a lemondást."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": []
+  },
+  {
+   "serviceId": "youtube-music",
+   "name": "YouTube Music",
+   "aliases": [
+    "YouTube Music Premium"
+   ],
+   "category": "music",
+   "simpleIcon": "youtubemusic",
+   "website": "https://music.youtube.com/",
+   "cancelUrl": "https://www.youtube.com/paid_memberships",
+   "signupUrl": "https://www.youtube.com/musicpremium",
+   "helpUrl": "https://support.google.com/youtube/answer/6308278?hl=hu",
+   "steps": {
+    "en": [
+     "Open youtube.com/paid_memberships.",
+     "Choose Manage membership, then Deactivate.",
+     "Continue, pick a reason and confirm the cancellation."
+    ],
+    "hu": [
+     "Nyisd meg a youtube.com/paid_memberships oldalt.",
+     "Kattints a Tagság kezelése, majd az Inaktiválás gombra.",
+     "Folytasd, válassz indokot, és erősítsd meg a lemondást."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": []
+  },
+  {
+   "serviceId": "spotify",
+   "name": "Spotify",
+   "aliases": [
+    "Spotify Premium"
+   ],
+   "category": "music",
+   "simpleIcon": "spotify",
+   "website": "https://www.spotify.com/hu/",
+   "cancelUrl": "https://www.spotify.com/account/",
+   "signupUrl": "https://www.spotify.com/hu/premium/",
+   "helpUrl": "https://support.spotify.com/hu/article/cancel-premium/",
+   "steps": {
+    "en": [
+     "Sign in and open Manage your plan on your account page.",
+     "Choose Cancel subscription."
+    ],
+    "hu": [
+     "Jelentkezz be, és lépj a fiókoldalon a Csomagom kezelése részhez.",
+     "Válaszd az Előfizetés lemondása lehetőséget."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": [
+    {
+     "planId": "spotify-individual",
+     "name": "Individual",
+     "amountMinor": 219000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.spotify.com/hu/premium/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "spotify-student",
+     "name": "Student",
+     "amountMinor": 119000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.spotify.com/hu/premium/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "spotify-duo",
+     "name": "Duo",
+     "amountMinor": 309000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.spotify.com/hu/premium/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "spotify-family-4",
+     "name": "Family (4)",
+     "amountMinor": 369000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.spotify.com/hu/premium/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "spotify-family-6",
+     "name": "Family (6)",
+     "amountMinor": 409000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.spotify.com/hu/premium/",
+     "checkedOn": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "serviceId": "apple-music",
+   "name": "Apple Music",
+   "aliases": [],
+   "category": "music",
+   "simpleIcon": "applemusic",
+   "website": "https://www.apple.com/hu/apple-music/",
+   "cancelUrl": "https://apps.apple.com/account/subscriptions",
+   "signupUrl": "https://www.apple.com/hu/apple-music/",
+   "helpUrl": "https://support.apple.com/hu-hu/118428",
+   "steps": {
+    "en": [
+     "If Google Play bills you, cancel in the Google Play app.",
+     "If Apple bills you, sign in at account.apple.com and follow the instructions there.",
+     "Or on an iPhone: Settings, your name, Subscriptions, choose it, Cancel Subscription."
+    ],
+    "hu": [
+     "Ha a Google Play számláz, a Google Play appban mondd le.",
+     "Ha az Apple számláz, lépj be az account.apple.com oldalon, és kövesd az ottani utasításokat.",
+     "Vagy iPhone-on: Beállítások, a neved, Előfizetések, válaszd ki, majd Előfizetés törlése."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": [
+    {
+     "planId": "apple-music-individual",
+     "name": "Individual",
+     "amountMinor": 219000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.apple.com/hu/apple-music/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "apple-music-family",
+     "name": "Family",
+     "amountMinor": 369000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.apple.com/hu/apple-music/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "apple-music-student",
+     "name": "Student",
+     "amountMinor": 119000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.apple.com/hu/apple-music/",
+     "checkedOn": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "serviceId": "tidal",
+   "name": "TIDAL",
+   "aliases": [
+    "Tidal"
+   ],
+   "category": "music",
+   "simpleIcon": "tidal",
+   "website": "https://tidal.com/",
+   "cancelUrl": null,
+   "signupUrl": null,
+   "helpUrl": null,
+   "steps": null,
+   "stepsCheckedOn": null,
+   "plans": []
+  },
+  {
+   "serviceId": "deezer",
+   "name": "Deezer",
+   "aliases": [
+    "Deezer Premium"
+   ],
+   "category": "music",
+   "simpleIcon": "deezer",
+   "website": "https://www.deezer.com/hu/",
+   "cancelUrl": null,
+   "signupUrl": "https://www.deezer.com/hu/offers",
+   "helpUrl": "https://support.deezer.com/hc/en-gb/articles/214349245-Cancel-Your-Deezer-Subscription",
+   "steps": {
+    "en": [
+     "On the web, open your profile, then Account Settings.",
+     "Choose Manage my subscription, then Cancel my subscription.",
+     "Pick a reason and confirm."
+    ],
+    "hu": [
+     "A weben nyisd meg a profilodat, majd a fiókbeállításokat (Account Settings).",
+     "Válaszd a Manage my subscription, majd a Cancel my subscription lehetőséget.",
+     "Válassz indokot, és erősítsd meg."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": []
+  },
+  {
+   "serviceId": "xbox-game-pass",
+   "name": "Xbox Game Pass",
+   "aliases": [
+    "Game Pass",
+    "Xbox"
+   ],
+   "category": "gaming",
+   "simpleIcon": null,
+   "website": "https://www.xbox.com/hu-HU/xbox-game-pass",
+   "cancelUrl": "https://account.microsoft.com/services",
+   "signupUrl": "https://www.xbox.com/hu-HU/xbox-game-pass",
+   "helpUrl": "https://support.microsoft.com/hu-hu/accounts-billing/subscriptions/cancel-your-microsoft-subscription",
+   "steps": {
+    "en": [
+     "Open the Subscriptions page and sign in with the account you bought it with.",
+     "Find the subscription and choose Manage.",
+     "Choose Cancel and follow the instructions."
+    ],
+    "hu": [
+     "Nyisd meg az Előfizetések lapot azzal a fiókkal, amellyel vásároltál.",
+     "Keresd meg az előfizetést, és válaszd a Kezelés lehetőséget.",
+     "Válaszd a Megszakítás gombot, és kövesd az utasításokat."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": [
+    {
+     "planId": "xbox-game-pass-essential",
+     "name": "Essential",
+     "amountMinor": 359000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.xbox.com/hu-HU/xbox-game-pass",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "xbox-game-pass-premium",
+     "name": "Premium",
+     "amountMinor": 499000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.xbox.com/hu-HU/xbox-game-pass",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "xbox-game-pass-ultimate",
+     "name": "Ultimate",
+     "amountMinor": 709000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.xbox.com/hu-HU/xbox-game-pass",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "xbox-game-pass-pc",
+     "name": "PC Game Pass",
+     "amountMinor": 509000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.xbox.com/hu-HU/xbox-game-pass",
+     "checkedOn": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "serviceId": "playstation-plus",
+   "name": "PlayStation Plus",
+   "aliases": [
+    "PS Plus",
+    "PS+"
+   ],
+   "category": "gaming",
+   "simpleIcon": "playstation",
+   "website": "https://www.playstation.com/hu-hu/ps-plus/",
+   "cancelUrl": null,
+   "signupUrl": "https://www.playstation.com/hu-hu/ps-plus/",
+   "helpUrl": "https://www.playstation.com/hu-hu/support/subscriptions/cancel-playstation-plus/",
+   "steps": {
+    "en": [
+     "On the web, sign in to Account Management.",
+     "Choose Subscription in the menu on the left.",
+     "Choose Cancel Subscription next to PlayStation Plus."
+    ],
+    "hu": [
+     "A weben jelentkezz be a Fiókkezelés menübe.",
+     "A bal oldali menüben válaszd az Előfizetés lehetőséget.",
+     "A PlayStation Plus mellett válaszd az Előfizetés lemondása lehetőséget."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": [
+    {
+     "planId": "playstation-plus-essential",
+     "name": "Essential",
+     "amountMinor": 399000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "playstation-plus-essential-3m",
+     "name": "Essential (3 months)",
+     "amountMinor": 1089000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 3,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "playstation-plus-essential-year",
+     "name": "Essential (12 months)",
+     "amountMinor": 2839000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "playstation-plus-extra",
+     "name": "Extra",
+     "amountMinor": 619000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "playstation-plus-extra-3m",
+     "name": "Extra (3 months)",
+     "amountMinor": 1749000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 3,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "playstation-plus-extra-year",
+     "name": "Extra (12 months)",
+     "amountMinor": 4999000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "playstation-plus-premium",
+     "name": "Premium",
+     "amountMinor": 749000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "playstation-plus-premium-3m",
+     "name": "Premium (3 months)",
+     "amountMinor": 2189000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 3,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "playstation-plus-premium-year",
+     "name": "Premium (12 months)",
+     "amountMinor": 6039000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
+     "checkedOn": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "serviceId": "nintendo-switch-online",
+   "name": "Nintendo Switch Online",
+   "aliases": [
+    "Nintendo Online"
+   ],
+   "category": "gaming",
+   "simpleIcon": null,
+   "website": "https://www.nintendo.com/",
+   "cancelUrl": "https://accounts.nintendo.com/portal",
+   "signupUrl": null,
+   "helpUrl": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/41196/~/how-to-cancel-a-nintendo-switch-online-membership-or-adjust-auto-renewal",
+   "steps": {
+    "en": [
+     "Sign in at accounts.nintendo.com/portal with the account that bought it.",
+     "Choose Nintendo Switch Online.",
+     "Turn off automatic renewal and confirm, at least 48 hours before it expires."
+    ],
+    "hu": [
+     "Jelentkezz be az accounts.nintendo.com/portal oldalon azzal a fiókkal, amellyel vásároltál.",
+     "Válaszd a Nintendo Switch Online lehetőséget.",
+     "Kapcsold ki az automatikus megújítást és erősítsd meg, legalább 48 órával a lejárat előtt."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": []
+  },
+  {
+   "serviceId": "ea-play",
+   "name": "EA Play",
+   "aliases": [
+    "EA Access"
+   ],
+   "category": "gaming",
+   "simpleIcon": "ea",
+   "website": "https://www.ea.com/ea-play",
+   "cancelUrl": null,
+   "signupUrl": "https://www.playstation.com/hu-hu/games/ea-play/",
+   "helpUrl": "https://help.ea.com/hu/articles/ea-account/manage-ea-play-on-pc-membership/",
+   "steps": {
+    "en": [
+     "For EA Play on PC, sign in to your EA account.",
+     "Open Subscriptions and Memberships, then EA Play.",
+     "Cancel your membership there. Bought on PlayStation, Xbox, Steam or Epic? Cancel there."
+    ],
+    "hu": [
+     "PC-n jelentkezz be az EA-fiókodba.",
+     "Nyisd meg a Subscriptions and Memberships lapot, majd az EA Play lehetőséget.",
+     "Mondd le a tagságot. A PlayStationön, Xboxon, Steamen vagy Epicen vett tagságot ott mondd le."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": [
+    {
+     "planId": "ea-play-playstation",
+     "name": "PlayStation",
+     "amountMinor": 219000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.playstation.com/hu-hu/games/ea-play/",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "ea-play-playstation-year",
+     "name": "PlayStation (12 months)",
+     "amountMinor": 1499000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.playstation.com/hu-hu/games/ea-play/",
+     "checkedOn": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "serviceId": "geforce-now",
+   "name": "GeForce NOW",
+   "aliases": [
+    "NVIDIA GeForce NOW"
+   ],
+   "category": "gaming",
+   "simpleIcon": "nvidia",
+   "website": "https://www.nvidia.com/en-eu/geforce-now/",
+   "cancelUrl": null,
+   "signupUrl": null,
+   "helpUrl": null,
+   "steps": null,
+   "stepsCheckedOn": null,
+   "plans": []
+  },
+  {
+   "serviceId": "discord-nitro",
+   "name": "Discord Nitro",
+   "aliases": [
+    "Discord",
+    "Nitro"
+   ],
+   "category": "gaming",
+   "simpleIcon": "discord",
+   "website": "https://discord.com/nitro",
+   "cancelUrl": null,
+   "signupUrl": null,
+   "helpUrl": null,
+   "steps": null,
+   "stepsCheckedOn": null,
+   "plans": []
+  },
+  {
+   "serviceId": "bookbeat",
+   "name": "BookBeat",
+   "aliases": [],
+   "category": "reading",
+   "simpleIcon": null,
+   "website": "https://www.bookbeat.com/hu",
+   "cancelUrl": null,
+   "signupUrl": "https://www.bookbeat.com/hu",
+   "helpUrl": null,
+   "steps": null,
+   "stepsCheckedOn": null,
+   "plans": [
+    {
+     "planId": "bookbeat-basic",
+     "name": "Basic (20 hours)",
+     "amountMinor": 799,
+     "currency": "EUR",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.bookbeat.com/hu",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "bookbeat-standard",
+     "name": "Standard (50 hours)",
+     "amountMinor": 999,
+     "currency": "EUR",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.bookbeat.com/hu",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "bookbeat-premium",
+     "name": "Premium (100 hours)",
+     "amountMinor": 1499,
+     "currency": "EUR",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://www.bookbeat.com/hu",
+     "checkedOn": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "serviceId": "audible",
+   "name": "Audible",
+   "aliases": [],
+   "category": "reading",
+   "simpleIcon": "audible",
+   "website": "https://www.audible.com/",
+   "cancelUrl": null,
+   "signupUrl": null,
+   "helpUrl": null,
+   "steps": null,
+   "stepsCheckedOn": null,
+   "plans": []
+  },
+  {
+   "serviceId": "kindle-unlimited",
+   "name": "Kindle Unlimited",
+   "aliases": [
+    "Amazon Kindle Unlimited"
+   ],
+   "category": "reading",
+   "simpleIcon": null,
+   "website": "https://www.amazon.com/kindle-dbs/hz/subscribe/ku",
+   "cancelUrl": null,
+   "signupUrl": null,
+   "helpUrl": null,
+   "steps": null,
+   "stepsCheckedOn": null,
+   "plans": []
+  },
+  {
+   "serviceId": "telex",
+   "name": "Telex",
+   "aliases": [
+    "Telex támogatás"
+   ],
+   "category": "reading",
+   "simpleIcon": null,
+   "website": "https://telex.hu/",
+   "cancelUrl": null,
+   "signupUrl": "https://telex.hu/tamogatas",
+   "helpUrl": null,
+   "steps": null,
+   "stepsCheckedOn": null,
+   "plans": []
+  },
+  {
+   "serviceId": "444",
+   "name": "444",
+   "aliases": [
+    "444.hu",
+    "444 Kör",
+    "Magyar Jeti"
+   ],
+   "category": "reading",
+   "simpleIcon": null,
+   "website": "https://444.hu/",
+   "cancelUrl": null,
+   "signupUrl": "https://magyarjeti.hu/kor/csomagok",
+   "helpUrl": "https://magyarjeti.hu/kor/csomagok",
+   "steps": {
+    "en": [
+     "Sign in to your profile.",
+     "Open the subscriptions menu.",
+     "Press the cancel button."
+    ],
+    "hu": [
+     "Lépj be a profilodba.",
+     "Kattints az előfizetések menüre.",
+     "Nyomd meg a lemondás gombot."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": [
+    {
+     "planId": "444-cikkek",
+     "name": "444 cikkek (from)",
+     "amountMinor": 239000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://magyarjeti.hu/kor/csomagok",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "444-kozosseg",
+     "name": "444 közösség (from)",
+     "amountMinor": 299000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://magyarjeti.hu/kor/csomagok",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "444-belso-kor",
+     "name": "444 belső kör (from)",
+     "amountMinor": 499000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://magyarjeti.hu/kor/csomagok",
+     "checkedOn": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "serviceId": "hvg",
+   "name": "HVG",
+   "aliases": [
+    "hvg360",
+    "HVG360"
+   ],
+   "category": "reading",
+   "simpleIcon": null,
+   "website": "https://hvg.hu/",
+   "cancelUrl": null,
+   "signupUrl": "https://bolt.hvg.hu/hvg360-elofizetes",
+   "helpUrl": null,
+   "steps": null,
+   "stepsCheckedOn": null,
+   "plans": []
+  },
+  {
+   "serviceId": "magyar-hang",
+   "name": "Magyar Hang",
+   "aliases": [
+    "hang.hu",
+    "Magyar Hang Plusz"
+   ],
+   "category": "reading",
+   "simpleIcon": null,
+   "website": "https://hang.hu/",
+   "cancelUrl": "https://hang.hu/profil",
+   "signupUrl": "https://hang.hu/elofizetes",
+   "helpUrl": "https://hang.hu/elofizetes/magyar-hang-plusz-online-havi-elofizetes-4",
+   "steps": {
+    "en": [
+     "Sign in to your hang.hu account.",
+     "Cancel the monthly subscription there."
+    ],
+    "hu": [
+     "Lépj be a hang.hu fiókodba.",
+     "Ott mondd le a havi előfizetést."
+    ]
+   },
+   "stepsCheckedOn": "2026-12-22",
+   "plans": [
+    {
+     "planId": "magyar-hang-plusz",
+     "name": "Plusz online",
+     "amountMinor": 169000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-plusz-6m",
+     "name": "Plusz online (6 months)",
+     "amountMinor": 999000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 6,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-plusz-year",
+     "name": "Plusz online (yearly)",
+     "amountMinor": 1920000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-print-3m",
+     "name": "Print (3 months)",
+     "amountMinor": 930000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 3,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-print-6m",
+     "name": "Print (6 months)",
+     "amountMinor": 1821000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 6,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-print-year",
+     "name": "Print (yearly)",
+     "amountMinor": 3294000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-pdf-3m",
+     "name": "PDF (3 months)",
+     "amountMinor": 770000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 3,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-pdf-6m",
+     "name": "PDF (6 months)",
+     "amountMinor": 1480000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 6,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-pdf-year",
+     "name": "PDF (yearly)",
+     "amountMinor": 2700000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-pdf-plusz-3m",
+     "name": "PDF + Plusz (3 months)",
+     "amountMinor": 1030000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 3,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-pdf-plusz-6m",
+     "name": "PDF + Plusz (6 months)",
+     "amountMinor": 1965000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 6,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-pdf-plusz-year",
+     "name": "PDF + Plusz (yearly)",
+     "amountMinor": 3650000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-print-plusz-3m",
+     "name": "Print + Plusz (3 months)",
+     "amountMinor": 1290000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 3,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-print-plusz-6m",
+     "name": "Print + Plusz (6 months)",
+     "amountMinor": 2410000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 6,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-print-plusz-year",
+     "name": "Print + Plusz (yearly)",
+     "amountMinor": 4374000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-print-pdf-3m",
+     "name": "Print + PDF (3 months)",
+     "amountMinor": 1290000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 3,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-print-pdf-6m",
+     "name": "Print + PDF (6 months)",
+     "amountMinor": 2410000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 6,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    },
+    {
+     "planId": "magyar-hang-print-pdf-year",
+     "name": "Print + PDF (yearly)",
+     "amountMinor": 4374000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://hang.hu/elofizetes",
+     "checkedOn": "2026-12-28"
+    }
+   ]
+  }
+ ]
+}

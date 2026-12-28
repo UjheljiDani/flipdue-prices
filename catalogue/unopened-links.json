@@ -1,0 +1,230 @@
+{
+ "revolut": {
+  "website": "https://revolut.com/",
+  "from": "https://apps.apple.com/hu/app/revolut-mobile-finance/id932493382",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://revolut.com)."
+ },
+ "emag-genius": {
+  "website": "https://www.emag.hu/",
+  "from": "https://apps.apple.com/hu/app/emag-hu/id999395947",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (no sellerUrl, plain home page)."
+ },
+ "alzaplus": {
+  "website": "https://www.alza.hu/",
+  "from": "https://apps.apple.com/hu/app/alza/id582287621",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://www.alza.cz/en/app)."
+ },
+ "allegro-smart": {
+  "website": "https://allegro.hu/",
+  "from": "https://apps.apple.com/hu/app/allegro/id305659772",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://allegro.pl/kampania/aplikacja-mobilna)."
+ },
+ "uber-one": {
+  "website": "https://www.uber.com/",
+  "from": "https://apps.apple.com/hu/app/uber-rides-eats-and-more/id368677368",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://www.uber.com)."
+ },
+ "patreon": {
+  "website": "https://www.patreon.com/",
+  "from": "https://apps.apple.com/hu/app/patreon/id1044456188",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://www.patreon.com)."
+ },
+ "udemy": {
+  "website": "https://www.udemy.com/",
+  "from": "https://apps.apple.com/hu/app/udemy-online-video-courses/id562413829",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl http://www.udemy.com)."
+ },
+ "skillshare": {
+  "website": "https://www.skillshare.com/",
+  "from": "https://apps.apple.com/hu/app/skillshare-creativity-classes/id916819843",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (no sellerUrl, plain home page)."
+ },
+ "masterclass": {
+  "website": "https://www.masterclass.com/",
+  "from": "https://apps.apple.com/hu/app/masterclass-online-classes/id1273867416",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (no sellerUrl, plain home page)."
+ },
+ "datacamp": {
+  "website": "https://www.datacamp.com/",
+  "from": "https://apps.apple.com/hu/app/datacamp-learn-ai-python-code/id1263413087",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://www.datacamp.com/mobile)."
+ },
+ "quizlet": {
+  "website": "https://quizlet.com/",
+  "from": "https://apps.apple.com/hu/app/quizlet-ai-powered-flashcards/id546473125",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://quizlet.com/)."
+ },
+ "chess-com": {
+  "website": "https://www.chess.com/",
+  "from": "https://apps.apple.com/hu/app/chess-com-play-and-learn/id329218549",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://www.chess.com)."
+ },
+ "fortnite-crew": {
+  "website": "https://www.fortnite.com/",
+  "from": "https://apps.apple.com/hu/app/fortnite/id6483539426",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://www.fortnite.com/)."
+ },
+ "calm": {
+  "website": "https://www.calm.com/",
+  "from": "https://apps.apple.com/hu/app/calm-sleep-meditation/id571800810",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://www.calm.com)."
+ },
+ "whoop": {
+  "website": "https://whoop.com/",
+  "from": "https://apps.apple.com/hu/app/whoop/id933944389",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl http://whoop.com)."
+ },
+ "classpass": {
+  "website": "https://classpass.com/",
+  "from": "https://apps.apple.com/hu/app/classpass-fitness-wellness/id912947244",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://classpass.com/)."
+ },
+ "tesla-connectivity": {
+  "website": "https://www.tesla.com/",
+  "from": "https://apps.apple.com/hu/app/tesla/id582007913",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://www.tesla.com/en_gb)."
+ },
+ "godaddy": {
+  "website": "https://www.godaddy.com/",
+  "from": "https://apps.apple.com/hu/app/godaddy-websites-marketing/id535811906",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://godaddy.com/studio)."
+ },
+ "namecheap": {
+  "website": "https://www.namecheap.com/",
+  "from": "https://apps.apple.com/hu/app/namecheap/id482604032",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl http://www.namecheap.com/)."
+ },
+ "nordpass": {
+  "website": "https://nordpass.com/",
+  "from": "https://apps.apple.com/hu/app/nordpass-password-manager/id1486322860",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://nordpass.com/)."
+ },
+ "ancestry": {
+  "website": "https://www.ancestry.co.uk/",
+  "from": "https://apps.apple.com/hu/app/ancestry-family-history-dna/id349554263",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl http://www.ancestry.co.uk/ancestry-app)."
+ },
+ "kaspersky": {
+  "website": "https://www.kaspersky.com/",
+  "from": "https://apps.apple.com/hu/app/vpn-security-by-kaspersky/id1089969624",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl http://www.kaspersky.com/)."
+ },
+ "lovable": {
+  "website": "https://lovable.dev/",
+  "from": "https://apps.apple.com/hu/app/lovable-build-apps-with-ai/id6757471107",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://lovable.dev)."
+ },
+ "poe": {
+  "website": "https://poe.com/",
+  "from": "https://apps.apple.com/hu/app/poe-fast-ai-chat/id1640745955",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (no sellerUrl, plain home page)."
+ },
+ "quillbot": {
+  "website": "https://quillbot.com/",
+  "from": "https://apps.apple.com/hu/app/quillbot-gen-ai-writing-tool/id6463116243",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://quillbot.com/)."
+ },
+ "voyo": {
+  "website": "https://voyo.protv.ro/",
+  "from": "https://apps.apple.com/hu/app/voyo-romania/id544688095",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl http://voyo.protv.ro)."
+ },
+ "filmbox": {
+  "website": "https://www.filmboxplus.com/",
+  "from": "https://apps.apple.com/hu/app/filmbox-stream/id1527246069",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://www.filmboxplus.com)."
+ },
+ "kobo-plus": {
+  "website": "https://www.kobo.com/",
+  "from": "https://apps.apple.com/hu/app/kobo-books-audiobooks/id301259483",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl http://www.kobo.com)."
+ },
+ "medium": {
+  "website": "https://medium.com/",
+  "from": "https://apps.apple.com/hu/app/medium-read-write-stories/id828256236",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://about.medium.com/)."
+ },
+ "pressreader": {
+  "website": "https://www.pressreader.com/",
+  "from": "https://apps.apple.com/hu/app/pressreader-news-magazines/id313904711",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl http://www.pressreader.com)."
+ },
+ "marvel-unlimited": {
+  "website": "https://www.marvel.com/",
+  "from": "https://apps.apple.com/hu/app/marvel-unlimited/id607205403",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://www.marvel.com/comics/unlimited)."
+ },
+ "blinkist": {
+  "website": "https://www.blinkist.com/",
+  "from": "https://apps.apple.com/us/app/blinkist-book-summaries-daily/id568839295",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://www.blinkist.com)."
+ },
+ "economist": {
+  "website": "https://www.economist.com/",
+  "from": "https://apps.apple.com/hu/app/the-economist-news-analysis/id1239397626",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://www.economist.com)."
+ },
+ "new-york-times": {
+  "website": "https://www.nytimes.com/",
+  "from": "https://apps.apple.com/hu/app/nytimes-breaking-world-news/id284862083",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl http://www.nytimes.com/services/mobile/apps/)."
+ },
+ "financial-times": {
+  "website": "https://www.ft.com/",
+  "from": "https://apps.apple.com/hu/app/financial-times-business-news/id1200842933",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://subs.ft.com/ft-app)."
+ },
+ "wsj": {
+  "website": "https://wsj.com/",
+  "from": "https://apps.apple.com/hu/app/wsj-global-news-markets/id364387007",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://wsj.com/)."
+ },
+ "bloomberg": {
+  "website": "https://www.bloomberg.com/",
+  "from": "https://apps.apple.com/hu/app/bloomberg-business-news-daily/id281941097",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl http://www.bloomberg.com)."
+ },
+ "zeit": {
+  "website": "https://www.zeit.de/",
+  "from": "https://apps.apple.com/us/app/die-zeit-nachrichten/id828889166",
+  "date": "2026-12-23",
+  "note": "Not opened: the service's site refuses automatic reading. Address from Apple's public search (sellerUrl https://premium.zeit.de/abo/probeabo?wt_zmc=fix.ext.zonpme.itunes.apps.probe.text.text.text&utm_medium=fix&utm_source=itunes_zonpme_ext&utm_campaign=apps&utm_content=probe_text_text_text)."
+ }
+}

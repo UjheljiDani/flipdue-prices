@@ -1,0 +1,1053 @@
+{"schemaVersion": 1, "country": "HU", "updatedOn": "2026-12-28", "services": [
+{
+ "serviceId": "icloud",
+ "name": "iCloud+",
+ "aliases": [
+  "iCloud",
+  "Apple iCloud"
+ ],
+ "category": "cloud",
+ "simpleIcon": "icloud",
+ "website": "https://www.icloud.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": "https://support.apple.com/en-us/108318",
+ "steps": {
+  "en": [
+   "On your iPhone (iOS 18.4 or later), open Settings and tap your name.",
+   "Tap Subscriptions, then iCloud+.",
+   "Tap Cancel Subscription, or See All Plans to pick a smaller one."
+  ],
+  "hu": [
+   "iPhone-on (iOS 18.4 vagy újabb) nyisd meg a Beállításokat, és koppints a nevedre.",
+   "Koppints az Előfizetések, majd az iCloud+ elemre.",
+   "Koppints az előfizetés lemondására, vagy válassz kisebb csomagot."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": [
+  {
+   "planId": "icloud-50gb",
+   "name": "50 GB",
+   "amountMinor": 39900,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://support.apple.com/en-us/108047",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "icloud-200gb",
+   "name": "200 GB",
+   "amountMinor": 129000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://support.apple.com/en-us/108047",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "icloud-2tb",
+   "name": "2 TB",
+   "amountMinor": 449000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://support.apple.com/en-us/108047",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "icloud-6tb",
+   "name": "6 TB",
+   "amountMinor": 1299000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://support.apple.com/en-us/108047",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "icloud-12tb",
+   "name": "12 TB",
+   "amountMinor": 2699000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://support.apple.com/en-us/108047",
+   "checkedOn": "2026-12-28"
+  }
+ ]
+},
+{
+ "serviceId": "google-one",
+ "name": "Google One",
+ "aliases": [
+  "Google storage",
+  "Google Drive storage"
+ ],
+ "category": "cloud",
+ "simpleIcon": "google",
+ "website": "https://one.google.com/",
+ "cancelUrl": "https://one.google.com/",
+ "signupUrl": "https://one.google.com/intl/en_hu/about/",
+ "helpUrl": "https://support.google.com/googleone/answer/9056360",
+ "steps": {
+  "en": [
+   "On a computer, open Google One (one.google.com).",
+   "Open Settings at the top right.",
+   "Choose Cancel membership and confirm."
+  ],
+  "hu": [
+   "Számítógépen nyisd meg a Google One-t (one.google.com).",
+   "Nyisd meg a Beállításokat jobb felül.",
+   "Válaszd a tagság lemondását, és erősítsd meg."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": [
+  {
+   "planId": "google-one-basic",
+   "name": "Basic (100 GB)",
+   "amountMinor": 69000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://one.google.com/intl/en_hu/about/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "google-one-standard",
+   "name": "Standard (200 GB)",
+   "amountMinor": 109000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://one.google.com/intl/en_hu/about/",
+   "checkedOn": "2026-12-28"
+  }
+ ]
+},
+{
+ "serviceId": "google-ai",
+ "name": "Google AI (Gemini)",
+ "aliases": [
+  "Gemini",
+  "Gemini Advanced",
+  "Google AI Pro",
+  "Google AI Plus",
+  "Google AI Ultra"
+ ],
+ "category": "software",
+ "simpleIcon": "googlegemini",
+ "website": "https://gemini.google.com/",
+ "cancelUrl": null,
+ "signupUrl": "https://gemini.google/hu/subscriptions/?hl=hu",
+ "helpUrl": "https://support.google.com/gemini/answer/14517446",
+ "steps": {
+  "en": [
+   "Go to gemini.google.com and open Settings at the bottom.",
+   "Choose Manage subscription; this opens Google One.",
+   "Choose Cancel membership and confirm."
+  ],
+  "hu": [
+   "Nyisd meg a gemini.google.com oldalt, majd alul a Beállításokat.",
+   "Válaszd az előfizetés kezelését; ez a Google One-t nyitja meg.",
+   "Válaszd a tagság lemondását, és erősítsd meg."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": [
+  {
+   "planId": "google-ai-plus",
+   "name": "AI Plus",
+   "amountMinor": 189000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://gemini.google/hu/subscriptions/?hl=hu",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "google-ai-pro",
+   "name": "AI Pro",
+   "amountMinor": 879000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://gemini.google/hu/subscriptions/?hl=hu",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "google-ai-ultra-5x",
+   "name": "AI Ultra 5x",
+   "amountMinor": 3599000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://gemini.google/hu/subscriptions/?hl=hu",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "google-ai-ultra-20x",
+   "name": "AI Ultra 20x",
+   "amountMinor": 8790000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://gemini.google/hu/subscriptions/?hl=hu",
+   "checkedOn": "2026-12-28"
+  }
+ ]
+},
+{
+ "serviceId": "dropbox",
+ "name": "Dropbox",
+ "aliases": [
+  "Dropbox Plus"
+ ],
+ "category": "cloud",
+ "simpleIcon": "dropbox",
+ "website": "https://www.dropbox.com/",
+ "cancelUrl": null,
+ "signupUrl": "https://www.dropbox.com/plans",
+ "helpUrl": "https://help.dropbox.com/plans/downgrade-dropbox-individual-plans",
+ "steps": {
+  "en": [
+   "Sign in at dropbox.com and open the account menu.",
+   "Choose Manage account.",
+   "At the bottom, choose Cancel plan and follow the prompts."
+  ],
+  "hu": [
+   "Jelentkezz be a dropbox.com oldalon, és nyisd meg a fiókmenüt.",
+   "Válaszd a fiók kezelését (Manage account).",
+   "A lap alján válaszd a Cancel plan lehetőséget, és kövesd az utasításokat."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": []
+},
+{
+ "serviceId": "microsoft-365",
+ "name": "Microsoft 365",
+ "aliases": [
+  "Office 365",
+  "Office"
+ ],
+ "category": "software",
+ "simpleIcon": null,
+ "website": "https://www.microsoft.com/hu-hu/microsoft-365",
+ "cancelUrl": "https://account.microsoft.com/services/microsoft365",
+ "signupUrl": "https://www.microsoft.com/hu-hu/microsoft-365/buy/compare-all-microsoft-365-products",
+ "helpUrl": "https://support.microsoft.com/hu-hu/accounts-billing/subscriptions/cancel-a-microsoft-365-subscription",
+ "steps": {
+  "en": [
+   "Go to account.microsoft.com/services/microsoft365 and sign in with the account that bought it.",
+   "Choose Cancel subscription (it may be labelled Upgrade or Cancel).",
+   "Follow the prompts to the end.",
+   "Bought it in Google Play or the App Store? Cancel it there instead."
+  ],
+  "hu": [
+   "Nyisd meg az account.microsoft.com/services/microsoft365 oldalt, és lépj be a vásárláshoz használt fiókkal.",
+   "Válaszd az előfizetés lemondását (lehet, hogy Frissítés vagy Megszakítás a felirat).",
+   "Kövesd az utasításokat a végéig.",
+   "Ha a Google Playen vagy az App Store-ban vetted, ott mondd le."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": [
+  {
+   "planId": "microsoft-365-personal-monthly",
+   "name": "Personal (monthly)",
+   "amountMinor": 354900,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/buy/compare-all-microsoft-365-products",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "microsoft-365-personal-yearly",
+   "name": "Personal (yearly)",
+   "amountMinor": 3549900,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/buy/compare-all-microsoft-365-products",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "microsoft-365-family-monthly",
+   "name": "Family (monthly)",
+   "amountMinor": 464900,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/buy/compare-all-microsoft-365-products",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "microsoft-365-family-yearly",
+   "name": "Family (yearly)",
+   "amountMinor": 4649900,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/buy/compare-all-microsoft-365-products",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "microsoft-365-premium-monthly",
+   "name": "Premium (monthly)",
+   "amountMinor": 878900,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/buy/compare-all-microsoft-365-products",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "microsoft-365-premium-yearly",
+   "name": "Premium (yearly)",
+   "amountMinor": 8789900,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/buy/compare-all-microsoft-365-products",
+   "checkedOn": "2026-12-28"
+  }
+ ]
+},
+{
+ "serviceId": "notion",
+ "name": "Notion",
+ "aliases": [
+  "Notion Plus"
+ ],
+ "category": "software",
+ "simpleIcon": "notion",
+ "website": "https://www.notion.com/",
+ "cancelUrl": null,
+ "signupUrl": "https://www.notion.com/pricing",
+ "helpUrl": "https://www.notion.com/help/upgrade-or-downgrade-your-plan",
+ "steps": {
+  "en": [
+   "On desktop or web, open Settings, then Billing.",
+   "Choose Change plan and cancel the paid plan."
+  ],
+  "hu": [
+   "Asztali gépen vagy weben nyisd meg a Settings, majd a Billing menüt.",
+   "Válaszd a Change plan lehetőséget, és mondd le a fizetős csomagot."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": []
+},
+{
+ "serviceId": "figma",
+ "name": "Figma",
+ "aliases": [
+  "Figma Professional"
+ ],
+ "category": "software",
+ "simpleIcon": "figma",
+ "website": "https://www.figma.com/",
+ "cancelUrl": null,
+ "signupUrl": "https://www.figma.com/pricing/",
+ "helpUrl": "https://help.figma.com/hc/en-us/articles/360046216313",
+ "steps": {
+  "en": [
+   "In the file browser, select your Professional team and open Admin.",
+   "Open the Settings tab.",
+   "In the Plan section, choose Cancel plan and give a reason."
+  ],
+  "hu": [
+   "A fájlböngészőben válaszd ki a Professional csapatot, és nyisd meg az Admin nézetet.",
+   "Nyisd meg a Settings fület.",
+   "A Plan részben válaszd a Cancel plan lehetőséget, és adj meg egy okot."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": []
+},
+{
+ "serviceId": "canva",
+ "name": "Canva",
+ "aliases": [
+  "Canva Pro"
+ ],
+ "category": "software",
+ "simpleIcon": null,
+ "website": "https://www.canva.com/hu_hu/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "adobe-creative-cloud",
+ "name": "Adobe Creative Cloud",
+ "aliases": [
+  "Adobe",
+  "Photoshop"
+ ],
+ "category": "software",
+ "simpleIcon": null,
+ "website": "https://www.adobe.com/hu/creativecloud.html",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": "https://helpx.adobe.com/account/individual/subscriptions-and-plans/renewals-and-cancellations/cancel-subscription.html",
+ "steps": {
+  "en": [
+   "Sign in to your Adobe account and find the Plans and payment window.",
+   "Choose Manage plan for the plan you want to end, then Cancel your plan.",
+   "Check the details, choose Continue to cancel, give a reason and finish. Bought through Apple, Google or Microsoft? Cancel there."
+  ],
+  "hu": [
+   "Jelentkezz be az Adobe-fiókodba, és keresd meg a „Plans and payment” ablakot.",
+   "A megszüntetni kívánt csomagnál válaszd a „Manage plan”, majd a „Cancel your plan” lehetőséget.",
+   "Nézd át az adatokat, válaszd a „Continue to cancel” gombot, adj meg okot, és fejezd be. Apple-ön, Google-ön vagy Microsofton át vetted? Ott mondd le."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-23",
+ "plans": []
+},
+{
+ "serviceId": "chatgpt",
+ "name": "ChatGPT",
+ "aliases": [
+  "ChatGPT Plus",
+  "ChatGPT Pro",
+  "OpenAI"
+ ],
+ "category": "software",
+ "simpleIcon": null,
+ "website": "https://chatgpt.com/",
+ "cancelUrl": null,
+ "signupUrl": "https://chatgpt.com/pricing",
+ "helpUrl": "https://help.openai.com/en/articles/7232927-canceling-your-chatgpt-subscription",
+ "steps": {
+  "en": [
+   "If you bought it on chatgpt.com, sign in and open Settings from the account menu.",
+   "Open Billing.",
+   "Under Cancel plan, choose Cancel."
+  ],
+  "hu": [
+   "Ha a chatgpt.com oldalon vetted, lépj be, és a fiókmenüből nyisd meg a Beállításokat.",
+   "Nyisd meg a számlázást (Billing).",
+   "A csomag lemondása (Cancel plan) résznél válaszd a lemondást."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": []
+},
+{
+ "serviceId": "claude",
+ "name": "Claude",
+ "aliases": [
+  "Claude Pro",
+  "Claude Max",
+  "Anthropic"
+ ],
+ "category": "software",
+ "simpleIcon": "claude",
+ "website": "https://claude.ai/",
+ "cancelUrl": null,
+ "signupUrl": "https://claude.com/pricing",
+ "helpUrl": "https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription",
+ "steps": {
+  "en": [
+   "On the web or desktop app, click your name at the bottom left and open Settings.",
+   "Open Billing.",
+   "Click Cancel, at least 24 hours before the next billing date."
+  ],
+  "hu": [
+   "Weben vagy az asztali appban kattints a nevedre bal alul, és nyisd meg a Settings menüt.",
+   "Nyisd meg a Billing részt.",
+   "Kattints a Cancel gombra, legalább 24 órával a következő terhelés előtt."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": []
+},
+{
+ "serviceId": "perplexity",
+ "name": "Perplexity",
+ "aliases": [
+  "Perplexity Pro"
+ ],
+ "category": "software",
+ "simpleIcon": "perplexity",
+ "website": "https://www.perplexity.ai/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "github-copilot",
+ "name": "GitHub Copilot",
+ "aliases": [
+  "GitHub"
+ ],
+ "category": "software",
+ "simpleIcon": "githubcopilot",
+ "website": "https://github.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": "https://docs.github.com/en/copilot/how-tos/manage-your-account/view-and-change-your-copilot-plan",
+ "steps": {
+  "en": [
+   "On GitHub, click your profile picture and open Settings.",
+   "Open Billing & licensing, then Licensing (or Plans and usage).",
+   "Under GitHub Copilot, open Manage subscription and cancel."
+  ],
+  "hu": [
+   "A GitHubon kattints a profilképedre, és nyisd meg a Settings menüt.",
+   "Nyisd meg a Billing & licensing, majd a Licensing (vagy Plans and usage) részt.",
+   "A GitHub Copilot résznél nyisd meg a Manage subscription menüt, és mondd le."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": [
+  {
+   "planId": "github-copilot-pro",
+   "name": "Pro",
+   "amountMinor": 1000,
+   "currency": "USD",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "github-copilot-pro-plus",
+   "name": "Pro+",
+   "amountMinor": 3900,
+   "currency": "USD",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "github-copilot-max",
+   "name": "Max",
+   "amountMinor": 10000,
+   "currency": "USD",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
+   "checkedOn": "2026-12-28"
+  }
+ ]
+},
+{
+ "serviceId": "1password",
+ "name": "1Password",
+ "aliases": [],
+ "category": "software",
+ "simpleIcon": "1password",
+ "website": "https://1password.com/",
+ "cancelUrl": null,
+ "signupUrl": "https://1password.com/pricing",
+ "helpUrl": "https://support.1password.com/manage-subscription/",
+ "steps": {
+  "en": [
+   "Sign in on 1Password.com.",
+   "Choose Billing in the sidebar.",
+   "Choose Cancel subscription and follow the instructions."
+  ],
+  "hu": [
+   "Jelentkezz be az 1Password.com oldalon.",
+   "Az oldalsávban válaszd a Billing menüt.",
+   "Válaszd a Cancel subscription lehetőséget, és kövesd az utasításokat."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": []
+},
+{
+ "serviceId": "nordvpn",
+ "name": "NordVPN",
+ "aliases": [
+  "Nord"
+ ],
+ "category": "software",
+ "simpleIcon": "nordvpn",
+ "website": "https://nordvpn.com/",
+ "cancelUrl": "https://my.nordaccount.com/",
+ "signupUrl": "https://nordvpn.com/pricing/",
+ "helpUrl": "https://support.nordvpn.com/hc/en-us/articles/19556844985489",
+ "steps": {
+  "en": [
+   "Sign in to your Nord Account.",
+   "Open the Billing tab.",
+   "Next to auto-renewal, choose cancel and confirm."
+  ],
+  "hu": [
+   "Jelentkezz be a Nord Account fiókodba.",
+   "Nyisd meg a Billing fület.",
+   "Az automatikus megújítás mellett válaszd a lemondást, és erősítsd meg."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": []
+},
+{
+ "serviceId": "proton",
+ "name": "Proton",
+ "aliases": [
+  "Proton Mail",
+  "Proton VPN",
+  "Proton Unlimited"
+ ],
+ "category": "software",
+ "simpleIcon": "proton",
+ "website": "https://proton.me/",
+ "cancelUrl": "https://account.proton.me/",
+ "signupUrl": "https://proton.me/pricing",
+ "helpUrl": "https://proton.me/support/manage-subscription",
+ "steps": {
+  "en": [
+   "Sign in at account.proton.me.",
+   "Open Settings, All settings, then Subscription.",
+   "Scroll to Cancel subscription and confirm twice."
+  ],
+  "hu": [
+   "Jelentkezz be az account.proton.me oldalon.",
+   "Nyisd meg a Settings, All settings, majd a Subscription részt.",
+   "Görgess a Cancel subscription gombhoz, és erősítsd meg kétszer."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": []
+},
+{
+ "serviceId": "duolingo",
+ "name": "Duolingo",
+ "aliases": [
+  "Super Duolingo",
+  "Duolingo Max"
+ ],
+ "category": "education",
+ "simpleIcon": "duolingo",
+ "website": "https://www.duolingo.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "linkedin-premium",
+ "name": "LinkedIn Premium",
+ "aliases": [
+  "LinkedIn"
+ ],
+ "category": "other",
+ "simpleIcon": null,
+ "website": "https://www.linkedin.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": "https://www.linkedin.com/help/billing/answer/a545578",
+ "steps": {
+  "en": [
+   "On a computer, click Me at the top of LinkedIn and open Premium features.",
+   "Choose Manage subscription under Plan Details.",
+   "Cancel at least one day before the next billing date."
+  ],
+  "hu": [
+   "Számítógépen kattints a LinkedIn tetején a Me menüre, és nyisd meg a Premium features pontot.",
+   "A Plan Details alatt válaszd a Manage subscription lehetőséget.",
+   "Mondd le legalább egy nappal a következő terhelés előtt."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": []
+},
+{
+ "serviceId": "x-premium",
+ "name": "X Premium",
+ "aliases": [
+  "Twitter Blue",
+  "X"
+ ],
+ "category": "other",
+ "simpleIcon": "x",
+ "website": "https://x.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "telegram-premium",
+ "name": "Telegram Premium",
+ "aliases": [
+  "Telegram"
+ ],
+ "category": "other",
+ "simpleIcon": "telegram",
+ "website": "https://telegram.org/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": "https://telegram.org/faq_premium",
+ "steps": {
+  "en": [
+   "Cancel where you bought it.",
+   "Bought in @PremiumBot: send /stop to the bot.",
+   "Bought through Google Play: tap your avatar there, then Payments & subscriptions."
+  ],
+  "hu": [
+   "Ott mondd le, ahol megvetted.",
+   "Ha a @PremiumBot-on keresztül vetted: küldd el a botnak a /stop parancsot.",
+   "Ha a Google Playen vetted: koppints ott a profilképedre, majd a fizetések és előfizetések menüre."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": []
+},
+{
+ "serviceId": "tinder",
+ "name": "Tinder",
+ "aliases": [
+  "Tinder Gold",
+  "Tinder Platinum"
+ ],
+ "category": "other",
+ "simpleIcon": "tinder",
+ "website": "https://tinder.com/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "aycm",
+ "name": "AYCM SportPass",
+ "aliases": [
+  "All You Can Move",
+  "AYCM"
+ ],
+ "category": "fitness",
+ "simpleIcon": null,
+ "website": "https://allyoucanmove.hu/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": "https://allyoucanmove.hu/tagsag/arlista/",
+ "steps": {
+  "en": [
+   "The contract runs to the end of the calendar year. You can only reduce the fee for two FLEXI months.",
+   "To end it early you must pay all remaining monthly fees in one sum.",
+   "Write to customer service at info@aycm.hu."
+  ],
+  "hu": [
+   "A szerződés a naptári év végéig szól. Csak két FLEXI hónapra lehet csökkentett díjat kérni.",
+   "Korábban csak a hátralévő havidíjak egyösszegű befizetésével szüntethető meg.",
+   "Írj az ügyfélszolgálatnak: info@aycm.hu."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": []
+},
+{
+ "serviceId": "strava",
+ "name": "Strava",
+ "aliases": [
+  "Strava Subscription"
+ ],
+ "category": "fitness",
+ "simpleIcon": "strava",
+ "website": "https://www.strava.com/",
+ "cancelUrl": null,
+ "signupUrl": "https://www.strava.com/pricing",
+ "helpUrl": "https://support.strava.com/en-us/articles/15401936-how-do-i-cancel-my-subscription",
+ "steps": {
+  "en": [
+   "Cancel where you subscribed, at least 24 hours before renewal.",
+   "Website: open Settings from your profile picture and cancel on the account page.",
+   "Android app: You tab, Settings, Your Strava Subscription, Manage Your Subscription, then cancel in Google Play."
+  ],
+  "hu": [
+   "Ott mondd le, ahol előfizettél, legalább 24 órával a megújulás előtt.",
+   "Weben: a profilképedről nyisd meg a Settings menüt, és a fiókoldalon mondd le.",
+   "Androidos appban: You fül, Settings, Your Strava Subscription, Manage Your Subscription, majd a Google Playen mondd le."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": []
+},
+{
+ "serviceId": "mol-bubi",
+ "name": "MOL Bubi",
+ "aliases": [
+  "Bubi",
+  "BKK Bubi"
+ ],
+ "category": "other",
+ "simpleIcon": null,
+ "website": "https://molbubi.hu/",
+ "cancelUrl": null,
+ "signupUrl": "https://bkk.hu/en/travel-information/bubi/",
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": [
+  {
+   "planId": "mol-bubi-monthly",
+   "name": "Classic monthly pass",
+   "amountMinor": 250000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://bkk.hu/en/travel-information/bubi/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "mol-bubi-yearly",
+   "name": "Classic annual pass",
+   "amountMinor": 1950000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://bkk.hu/en/travel-information/bubi/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "mol-bubi-monthly-budapestgo",
+   "name": "Classic monthly, with BudapestGO pass",
+   "amountMinor": 200000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://bkk.hu/en/travel-information/bubi/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "mol-bubi-yearly-budapestgo",
+   "name": "Classic annual, with BudapestGO pass",
+   "amountMinor": 1700000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://bkk.hu/en/travel-information/bubi/",
+   "checkedOn": "2026-12-28"
+  }
+ ]
+},
+{
+ "serviceId": "wolt-plus",
+ "name": "Wolt+",
+ "aliases": [
+  "Wolt Plus",
+  "Wolt"
+ ],
+ "category": "shopping",
+ "simpleIcon": null,
+ "website": "https://wolt.com/hu/hun",
+ "cancelUrl": null,
+ "signupUrl": "https://explore.wolt.com/hu/hun/wolt-plus",
+ "helpUrl": "https://explore.wolt.com/en/hun/woltplus-terms",
+ "steps": {
+  "en": [
+   "In Wolt, open your profile and the Wolt+ tab.",
+   "Open the manage membership menu.",
+   "Cancel at the latest on the day before the renewal date."
+  ],
+  "hu": [
+   "A Woltban nyisd meg a profilodat és a Wolt+ fület.",
+   "Nyisd meg a tagság kezelését.",
+   "Legkésőbb a megújulás előtti napon mondd le."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": [
+  {
+   "planId": "wolt-plus-monthly",
+   "name": "Monthly",
+   "amountMinor": 139000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://explore.wolt.com/hu/hun/wolt-plus",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "wolt-plus-yearly",
+   "name": "Yearly",
+   "amountMinor": 1140000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://explore.wolt.com/hu/hun/wolt-plus",
+   "checkedOn": "2026-12-28"
+  }
+ ]
+},
+{
+ "serviceId": "bolt-plus",
+ "name": "Bolt Plus",
+ "aliases": [
+  "Bolt"
+ ],
+ "category": "shopping",
+ "simpleIcon": null,
+ "website": "https://bolt.eu/hu-hu/",
+ "cancelUrl": null,
+ "signupUrl": "https://bolt.eu/hu-hu/plus/",
+ "helpUrl": "https://bolt.eu/hu-hu/plus/",
+ "steps": {
+  "en": [
+   "Open the Bolt app.",
+   "Go to your Bolt Plus membership and cancel it at least 24 hours before it renews."
+  ],
+  "hu": [
+   "Nyisd meg a Bolt appot.",
+   "Keresd meg a Bolt Plus tagságodat, és mondd le legalább 24 órával a megújulás előtt."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": []
+},
+{
+ "serviceId": "foodora-pro",
+ "name": "foodora PRO",
+ "aliases": [
+  "foodora"
+ ],
+ "category": "shopping",
+ "simpleIcon": null,
+ "website": "https://www.foodora.hu/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": null,
+ "steps": null,
+ "stepsCheckedOn": null,
+ "plans": []
+},
+{
+ "serviceId": "kifli-xtra",
+ "name": "Kifli Xtra",
+ "aliases": [
+  "Kifli",
+  "Xtra"
+ ],
+ "category": "shopping",
+ "simpleIcon": null,
+ "website": "https://www.kifli.hu/",
+ "cancelUrl": null,
+ "signupUrl": null,
+ "helpUrl": "https://cdn.kifli.hu/files/terms/TERMS_OF_THE_XTRA_MEMBERSHIP_SERVICE_FINAL_EN.pdf",
+ "steps": {
+  "en": [
+   "Sign in to your Kifli customer account and cancel the Xtra membership there.",
+   "Or write to info@kifli.hu.",
+   "Benefits stay until the end of the period you paid for."
+  ],
+  "hu": [
+   "Lépj be a Kifli fiókodba, és ott mondd le az Xtra tagságot.",
+   "Vagy írj az info@kifli.hu címre.",
+   "Az előnyök a kifizetett időszak végéig megmaradnak."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": [
+  {
+   "planId": "kifli-xtra-monthly",
+   "name": "Monthly",
+   "amountMinor": 279900,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://cdn.kifli.hu/files/terms/TERMS_OF_THE_XTRA_MEMBERSHIP_SERVICE_FINAL_EN.pdf",
+   "checkedOn": "2026-12-22"
+  },
+  {
+   "planId": "kifli-xtra-yearly",
+   "name": "Annual",
+   "amountMinor": 2799000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://cdn.kifli.hu/files/terms/TERMS_OF_THE_XTRA_MEMBERSHIP_SERVICE_FINAL_EN.pdf",
+   "checkedOn": "2026-12-22"
+  }
+ ]
+},
+{
+ "serviceId": "yettel-yepp",
+ "name": "Yepp (Yettel)",
+ "aliases": [
+  "Yepp"
+ ],
+ "category": "telecom",
+ "simpleIcon": null,
+ "website": "https://www.yettel.hu/yepp",
+ "cancelUrl": null,
+ "signupUrl": "https://www.yettel.hu/yepp",
+ "helpUrl": "https://www.yettel.hu/yepp/faq",
+ "steps": {
+  "en": [
+   "Open the Yettel app.",
+   "Contact customer service in the app chat and ask to cancel.",
+   "Or pause it under My subscriptions, for up to 6 months."
+  ],
+  "hu": [
+   "Nyisd meg a Yettel appot.",
+   "Kérd a lemondást az appban, az ügyfélszolgálati chaten.",
+   "Vagy szüneteltesd az Előfizetéseim menüben, legfeljebb 6 hónapra."
+  ]
+ },
+ "stepsCheckedOn": "2026-12-22",
+ "plans": [
+  {
+   "planId": "yettel-yepp-monthly",
+   "name": "Unlimited data",
+   "amountMinor": 699000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.yettel.hu/yepp",
+   "checkedOn": "2026-12-28"
+  }
+ ]
+}
+]}

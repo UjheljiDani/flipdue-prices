@@ -1,0 +1,603 @@
+{
+ "services": {
+  "netflix": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "netflix-basic": {
+     "patterns": [
+      "^Alap\n:? ?{price} / hónap"
+     ]
+    },
+    "netflix-standard": {
+     "patterns": [
+      "^Standard\n:? ?{price} / hónap"
+     ]
+    },
+    "netflix-premium": {
+     "patterns": [
+      "^Prémium\n:? ?{price} / hónap"
+     ]
+    }
+   },
+   "require": [
+    "^Árak \\(forintban\\)"
+   ]
+  },
+  "hbo-max": {
+   "form": "source",
+   "needsHungary": false,
+   "rules": {
+    "hbo-max-standard": {
+     "patterns": [
+      ">Standard</span><div><span data-testid=\"price-container\"[^>]*><span[^>]*><span class=\"price\">{price}</span>/hónap",
+      "\"plainText\":\"Standard\"\\},\"price\":\\{.{0,120}?\"currencyCode\":\"HUF\",\"amount\":\\{[^{}]*?\"plainText\":\"(?P<amount>[^\"]+)\"\\},\"period\":\\{[^{}]*?\"plainText\":\"hónap\"\\},\"currency\":\\{[^{}]*?\"plainText\":\"(?P<currency>[^\"]+)\""
+     ]
+    },
+    "hbo-max-premium": {
+     "patterns": [
+      ">Prémium</span><div><span data-testid=\"price-container\"[^>]*><span[^>]*><span class=\"price\">{price}</span>/hónap",
+      "\"plainText\":\"Prémium\"\\},\"price\":\\{.{0,120}?\"currencyCode\":\"HUF\",\"amount\":\\{[^{}]*?\"plainText\":\"(?P<amount>[^\"]+)\"\\},\"period\":\\{[^{}]*?\"plainText\":\"hónap\"\\},\"currency\":\\{[^{}]*?\"plainText\":\"(?P<currency>[^\"]+)\""
+     ]
+    },
+    "hbo-max-standard-year": {
+     "patterns": [
+      "\"plainText\":\"Standard\"\\},\"price\":\\{.{0,120}?\"currencyCode\":\"HUF\",\"amount\":\\{[^{}]*?\"plainText\":\"(?P<amount>[^\"]+)\"\\},\"period\":\\{[^{}]*?\"plainText\":\"év\"\\},\"currency\":\\{[^{}]*?\"plainText\":\"(?P<currency>[^\"]+)\""
+     ]
+    },
+    "hbo-max-premium-year": {
+     "patterns": [
+      "\"plainText\":\"Prémium\"\\},\"price\":\\{.{0,120}?\"currencyCode\":\"HUF\",\"amount\":\\{[^{}]*?\"plainText\":\"(?P<amount>[^\"]+)\"\\},\"period\":\\{[^{}]*?\"plainText\":\"év\"\\},\"currency\":\\{[^{}]*?\"plainText\":\"(?P<currency>[^\"]+)\""
+     ]
+    }
+   }
+  },
+  "skyshowtime": {
+   "form": "source",
+   "needsHungary": false,
+   "rules": {
+    "skyshowtime-standard-ads": {
+     "patterns": [
+      "ctaButtonText\\\\*\":\\\\*\"{price} /hónap\\\\*\",\\\\*\"ctaHref\\\\*\":\\\\*\"/hu/checkout\\?product\\[\\]=SHOWTIME_BASIC_MONTH_SUBS\\\\*\"",
+      "basket\\.upsell\\.variant3\\.SHOWTIME_BASIC_MONTH_SUBS\\.description\\\\*\":\\\\*\"[^\"\\\\]*?havi {price}-ért"
+     ]
+    },
+    "skyshowtime-standard": {
+     "patterns": [
+      "ctaButtonText\\\\*\":\\\\*\"{price} /hónap\\\\*\",\\\\*\"ctaHref\\\\*\":\\\\*\"/hu/checkout\\?product\\[\\]=SHOWTIME_STANDARD_PLUS_MONTH_SUBS\\\\*\"",
+      "basket\\.upsell\\.variant3\\.SHOWTIME_STANDARD_PLUS_MONTH_SUBS\\.description\\\\*\":\\\\*\"[^\"\\\\]*?havi {price}-ért"
+     ]
+    },
+    "skyshowtime-premium": {
+     "patterns": [
+      "ctaButtonText\\\\*\":\\\\*\"{price} /hónap\\\\*\",\\\\*\"ctaHref\\\\*\":\\\\*\"/hu/checkout\\?product\\[\\]=SHOWTIME_PREMIUM_MONTH_SUBS\\\\*\"",
+      "basket\\.upsell\\.variant3\\.SHOWTIME_PREMIUM_MONTH_SUBS\\.description\\\\*\":\\\\*\"[^\"\\\\]*?havi {price}-ért"
+     ]
+    }
+   }
+  },
+  "apple-tv": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "apple-tv-monthly": {
+     "patterns": [
+      "{price} havi díjért az egyhetes ingyenes próbaidőszak után",
+      "{price} havonta az ingyenes próbaidőszak után\\. Az Apple TV-előfizetés"
+     ]
+    }
+   }
+  },
+  "apple-music": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "apple-music-individual": {
+     "patterns": [
+      "^Egyéni\n{gap}az új előfizetőknek, majd {price}/hó",
+      "Az egyéni előfizetés ára csupán {price} havonta"
+     ]
+    },
+    "apple-music-family": {
+     "patterns": [
+      "^Család\n{gap}az új előfizetőknek, majd {price}/hó",
+      "vagy {price} \\(Családi előfizetés\\)"
+     ]
+    },
+    "apple-music-student": {
+     "patterns": [
+      "^Diák\n{gap}{price}/hó áron",
+      "diák.előfizetést, melynek ára havonta {price}"
+     ]
+    }
+   }
+  },
+  "rtl-plus": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "rtl-plus-premium": {
+     "patterns": [
+      "^Premium havi: {price} / hónap"
+     ]
+    },
+    "rtl-plus-premium-year": {
+     "patterns": [
+      "^Premium éves: {price} / év"
+     ]
+    },
+    "rtl-plus-premium-ads": {
+     "patterns": [
+      "^Premium reklámokkal havi: {price} / hónap"
+     ]
+    },
+    "rtl-plus-premium-ads-year": {
+     "patterns": [
+      "^Premium reklámokkal éves: {price} / év"
+     ]
+    }
+   }
+  },
+  "spotify": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "spotify-individual": {
+     "patterns": [
+      "^Premium\\nEgyéni\\n(?:{other} \\d+ hónapra\\n)?Utána {price}/hó",
+      "Csak Egyéni Premium csomag esetén\\. {other} \\d+ hónapra, majd {price}/hó"
+     ]
+    },
+    "spotify-student": {
+     "patterns": [
+      "^Premium\\nHallgatói\\n(?:{other} \\d+ hónapra\\n)?Utána {price}/hó"
+     ]
+    },
+    "spotify-duo": {
+     "patterns": [
+      "^Premium\nDuo\n{price}/hó"
+     ]
+    },
+    "spotify-family-4": {
+     "patterns": [
+      "^Premium\nCsaládi 4\n{price}/hó"
+     ]
+    },
+    "spotify-family-6": {
+     "patterns": [
+      "^Premium\nCsaládi 6\n{price}/hó"
+     ]
+    }
+   }
+  },
+  "icloud": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "icloud-50gb": {
+     "patterns": [
+      "^Hungary[^\\n(]{0,4}\\(HUF\\)\\n{price}\n{other}\n{other}\n{other}\n{other}\n(?!\\d)"
+     ]
+    },
+    "icloud-200gb": {
+     "patterns": [
+      "^Hungary[^\\n(]{0,4}\\(HUF\\)\\n{other}\n{price}\n{other}\n{other}\n{other}\n(?!\\d)"
+     ]
+    },
+    "icloud-2tb": {
+     "patterns": [
+      "^Hungary[^\\n(]{0,4}\\(HUF\\)\\n{other}\n{other}\n{price}\n{other}\n{other}\n(?!\\d)"
+     ]
+    },
+    "icloud-6tb": {
+     "patterns": [
+      "^Hungary[^\\n(]{0,4}\\(HUF\\)\\n{other}\n{other}\n{other}\n{price}\n{other}\n(?!\\d)"
+     ]
+    },
+    "icloud-12tb": {
+     "patterns": [
+      "^Hungary[^\\n(]{0,4}\\(HUF\\)\\n{other}\n{other}\n{other}\n{other}\n{price}\n(?!\\d)"
+     ]
+    }
+   },
+   "require": [
+    "^50 GB\n200 GB\n2 TB\n6 TB"
+   ]
+  },
+  "google-one": {
+   "form": "google_feed",
+   "needsHungary": false,
+   "scripts": "src=\"(/about/assets/d/[^\"]+\\.js)\"",
+   "name": "`(pricing_\\d{4}_\\d\\d_\\d\\d\\.json)`",
+   "feed": "https://one.google.com/intl/ALL_{cc}/about/feeds/{name}",
+   "require": [
+    "\"COUNTRY_CODE\": \"HU\""
+   ],
+   "currency": "\"CURRENCY_CODE\": \"(?P<currency>[A-Z]{3})\"",
+   "rules": {
+    "google-one-basic": {
+     "patterns": [
+      "\"PRICE_100_MONTHLY\": (?P<amount>\\d+(?:\\.\\d+)?)\\b"
+     ]
+    },
+    "google-one-standard": {
+     "patterns": [
+      "\"PRICE_200_MONTHLY\": (?P<amount>\\d+(?:\\.\\d+)?)\\b"
+     ]
+    }
+   }
+  },
+  "google-ai": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "google-ai-plus": {
+     "patterns": [
+      "^Google AI Plus\n{gap}{price}/hó"
+     ]
+    },
+    "google-ai-pro": {
+     "patterns": [
+      "^Google AI Pro\n{gap}{price}/hó"
+     ]
+    },
+    "google-ai-ultra-5x": {
+     "patterns": [
+      "{price}/hó: Ötször magasabb"
+     ]
+    },
+    "google-ai-ultra-20x": {
+     "patterns": [
+      "{price}/hó: 20-szor magasabb"
+     ]
+    }
+   }
+  },
+  "microsoft-365": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "microsoft-365-personal-monthly": {
+     "patterns": [
+      "^Microsoft 365 Egyszemélyes verzió\n{price}/hó$",
+      "^Microsoft 365 Egyszemélyes verzió\n{price}/hó \\(havi számlázás\\)"
+     ]
+    },
+    "microsoft-365-personal-yearly": {
+     "patterns": [
+      "^Microsoft 365 Egyszemélyes verzió\n{other}/hó\n{price}/év$",
+      "^Microsoft 365 Egyszemélyes verzió\n{price}/év \\(éves számlázás\\)"
+     ]
+    },
+    "microsoft-365-family-monthly": {
+     "patterns": [
+      "^Microsoft 365 Családi verzió\n{price}/hó$",
+      "^Microsoft 365 Családi verzió\n{price}/hó \\(havi számlázás\\)"
+     ]
+    },
+    "microsoft-365-family-yearly": {
+     "patterns": [
+      "^Microsoft 365 Családi verzió\n{other}/hó\n{price}/év$",
+      "^Microsoft 365 Családi verzió\n{price}/év \\(éves számlázás\\)"
+     ]
+    },
+    "microsoft-365-premium-monthly": {
+     "patterns": [
+      "^Microsoft 365 Prémium\n{price}/hó$",
+      "^Microsoft 365 Prémium\n{price}/hó \\(havi számlázás\\)"
+     ]
+    },
+    "microsoft-365-premium-yearly": {
+     "patterns": [
+      "^Microsoft 365 Prémium\n{other}/hó\n{price}/év$",
+      "^Microsoft 365 Prémium\n{price}/év \\(éves számlázás\\)"
+     ]
+    }
+   }
+  },
+  "github-copilot": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "github-copilot-pro": {
+     "patterns": [
+      "^Copilot Pro\n{price}$"
+     ]
+    },
+    "github-copilot-pro-plus": {
+     "patterns": [
+      "^Copilot Pro\\+\n{price}$"
+     ]
+    },
+    "github-copilot-max": {
+     "patterns": [
+      "^Copilot Max\n{price}$"
+     ]
+    }
+   },
+   "require": [
+    "^Price per month$"
+   ]
+  },
+  "mol-bubi": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "mol-bubi-monthly": {
+     "patterns": [
+      "^Classic MOL Bubi monthly pass\n{price}\n/ month"
+     ]
+    },
+    "mol-bubi-yearly": {
+     "patterns": [
+      "^Classic MOL Bubi annual pass\n{price}\n/ year"
+     ]
+    },
+    "mol-bubi-monthly-budapestgo": {
+     "patterns": [
+      "^Classic MOL Bubi monthly pass\n{other}\n/ month\nIf you are a\nBudapestGO\npass holder:\n{price}\n/ month"
+     ]
+    },
+    "mol-bubi-yearly-budapestgo": {
+     "patterns": [
+      "^Classic MOL Bubi annual pass\n{other}\n/ year\nIf you are a\nBudapestGO\npass holder:\n{price}\n/ year"
+     ]
+    }
+   }
+  },
+  "wolt-plus": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "wolt-plus-monthly": {
+     "patterns": [
+      "A havi előfizetési díj Magyarországon {price}"
+     ]
+    },
+    "wolt-plus-yearly": {
+     "patterns": [
+      "Az éves előfizetési díj Magyarországon {price}"
+     ]
+    }
+   }
+  },
+  "yettel-yepp": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "yettel-yepp-monthly": {
+     "patterns": [
+      "havi {price}-ért netezhetsz korlátlanul"
+     ]
+    }
+   }
+  },
+  "xbox-game-pass": {
+   "form": "xbox",
+   "needsHungary": false,
+   "script": "https://www.xbox.com/en-US/xbox-game-pass/JS/priceFetch.js",
+   "api": "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds={ids}&market={cc}&languages=hu-HU&MS-CV=DGU1mcuYo0WMMp%2BF.1",
+   "skus": {
+    "xbox-game-pass-essential": "CFQ7TTC0K5DJ",
+    "xbox-game-pass-premium": "CFQ7TTC0P85B",
+    "xbox-game-pass-ultimate": "CFQ7TTC0KHS0",
+    "xbox-game-pass-pc": "CFQ7TTC0KGQ8"
+   }
+  },
+  "playstation-plus": {
+   "form": "source",
+   "needsHungary": false,
+   "rules": {
+    "playstation-plus-essential": {
+     "patterns": [
+      "\"Product:IP9102-PPSA06902_00-PLUS1T01M0000000\":\\{\"id\":\"IP9102-PPSA06902_00-PLUS1T01M0000000\",[^{}]*\"price\":\\{[^{}]*?\"basePrice\":\"{price}\""
+     ]
+    },
+    "playstation-plus-essential-3m": {
+     "patterns": [
+      "\"Product:IP9102-PPSA06902_00-PLUS1T03M0000000\":\\{\"id\":\"IP9102-PPSA06902_00-PLUS1T03M0000000\",[^{}]*\"price\":\\{[^{}]*?\"basePrice\":\"{price}\""
+     ]
+    },
+    "playstation-plus-essential-year": {
+     "patterns": [
+      "\"Product:IP9102-PPSA06902_00-PLUS1T12M0000000\":\\{\"id\":\"IP9102-PPSA06902_00-PLUS1T12M0000000\",[^{}]*\"price\":\\{[^{}]*?\"basePrice\":\"{price}\""
+     ]
+    },
+    "playstation-plus-extra": {
+     "patterns": [
+      "\"Product:IP9102-PPSA06902_00-PLUS2T01M0000000\":\\{\"id\":\"IP9102-PPSA06902_00-PLUS2T01M0000000\",[^{}]*\"price\":\\{[^{}]*?\"basePrice\":\"{price}\""
+     ]
+    },
+    "playstation-plus-extra-3m": {
+     "patterns": [
+      "\"Product:IP9102-PPSA06902_00-PLUS2T03M0000000\":\\{\"id\":\"IP9102-PPSA06902_00-PLUS2T03M0000000\",[^{}]*\"price\":\\{[^{}]*?\"basePrice\":\"{price}\""
+     ]
+    },
+    "playstation-plus-extra-year": {
+     "patterns": [
+      "\"Product:IP9102-PPSA06902_00-PLUS2T12M0000000\":\\{\"id\":\"IP9102-PPSA06902_00-PLUS2T12M0000000\",[^{}]*\"price\":\\{[^{}]*?\"basePrice\":\"{price}\""
+     ]
+    },
+    "playstation-plus-premium": {
+     "patterns": [
+      "\"Product:IP9102-PPSA06902_00-PLUS3T01M0000000\":\\{\"id\":\"IP9102-PPSA06902_00-PLUS3T01M0000000\",[^{}]*\"price\":\\{[^{}]*?\"basePrice\":\"{price}\""
+     ]
+    },
+    "playstation-plus-premium-3m": {
+     "patterns": [
+      "\"Product:IP9102-PPSA06902_00-PLUS3T03M0000000\":\\{\"id\":\"IP9102-PPSA06902_00-PLUS3T03M0000000\",[^{}]*\"price\":\\{[^{}]*?\"basePrice\":\"{price}\""
+     ]
+    },
+    "playstation-plus-premium-year": {
+     "patterns": [
+      "\"Product:IP9102-PPSA06902_00-PLUS3T12M0000000\":\\{\"id\":\"IP9102-PPSA06902_00-PLUS3T12M0000000\",[^{}]*\"price\":\\{[^{}]*?\"basePrice\":\"{price}\""
+     ]
+    }
+   }
+  },
+  "ea-play": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "ea-play-playstation": {
+     "patterns": [
+      "^1 havi előfizetés\n{price}$"
+     ]
+    },
+    "ea-play-playstation-year": {
+     "patterns": [
+      "^12 havi előfizetés\n{price}$"
+     ]
+    }
+   }
+  },
+  "bookbeat": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "bookbeat-basic": {
+     "patterns": [
+      "^Basic\n20 hrs/month\n{price}\n/month"
+     ]
+    },
+    "bookbeat-standard": {
+     "patterns": [
+      "^Standard\n50 hrs/month\n{price}\n/month"
+     ]
+    },
+    "bookbeat-premium": {
+     "patterns": [
+      "^Premium\n100 hrs/month\n{price}\n/month"
+     ]
+    }
+   }
+  },
+  "444": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "444-cikkek": {
+     "patterns": [
+      "^444 cikkek\n{price}/hó-tól"
+     ]
+    },
+    "444-kozosseg": {
+     "patterns": [
+      "^444 közösség\n{price}/hó-tól"
+     ]
+    },
+    "444-belso-kor": {
+     "patterns": [
+      "^444 belső kör\n{price}/hó-tól"
+     ]
+    }
+   }
+  },
+  "magyar-hang": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "magyar-hang-plusz": {
+     "patterns": [
+      "^Magyar Hang Plusz – Online havi előfizetés[^\n]*\n{price}\n/ hó$"
+     ]
+    },
+    "magyar-hang-plusz-6m": {
+     "patterns": [
+      "^Magyar Hang Plusz – Online féléves előfizetés[^\n]*\n{price}\n/ félév$"
+     ]
+    },
+    "magyar-hang-plusz-year": {
+     "patterns": [
+      "^Magyar Hang Plusz – Online éves előfizetés[^\n]*\n{price}\n/ év$"
+     ]
+    },
+    "magyar-hang-print-3m": {
+     "patterns": [
+      "^Nyomtatott negyedéves előfizetés[^\n]*\n{price}\n/ negyedév$"
+     ]
+    },
+    "magyar-hang-pdf-3m": {
+     "patterns": [
+      "^Digitális \\(pdf\\) negyedéves előfizetés[^\n]*\n{price}\n/ negyedév$"
+     ]
+    },
+    "magyar-hang-pdf-plusz-3m": {
+     "patterns": [
+      "^„Nagyi” \\(pdf\\+Plusz\\) negyedéves előfizetés[^\n]*\n{price}\n/ negyedév$"
+     ]
+    },
+    "magyar-hang-print-plusz-3m": {
+     "patterns": [
+      "^„Nagyi” \\(nyomtatott\\+Plusz\\) negyedéves előfizetés[^\n]*\n{price}\n/ negyedév$"
+     ]
+    },
+    "magyar-hang-print-pdf-3m": {
+     "patterns": [
+      "^„Nagyi” \\(nyomtatott\\+pdf\\) negyedéves előfizetés[^\n]*\n{price}\n/ negyedév$"
+     ]
+    },
+    "magyar-hang-print-6m": {
+     "patterns": [
+      "^Nyomtatott féléves előfizetés[^\n]*\n{price}\n/ félév$"
+     ]
+    },
+    "magyar-hang-pdf-6m": {
+     "patterns": [
+      "^Digitális \\(pdf\\) féléves előfizetés[^\n]*\n{price}\n/ félév$"
+     ]
+    },
+    "magyar-hang-pdf-plusz-6m": {
+     "patterns": [
+      "^„Nagyi” \\(pdf\\+Plusz\\) féléves előfizetés[^\n]*\n{price}\n/ félév$"
+     ]
+    },
+    "magyar-hang-print-plusz-6m": {
+     "patterns": [
+      "^„Nagyi” \\(nyomtatott\\+Plusz\\) féléves előfizetés[^\n]*\n{price}\n/ félév$"
+     ]
+    },
+    "magyar-hang-print-pdf-6m": {
+     "patterns": [
+      "^„Nagyi” \\(nyomtatott\\+pdf\\) féléves előfizetés[^\n]*\n{price}\n/ félév$"
+     ]
+    },
+    "magyar-hang-print-year": {
+     "patterns": [
+      "^Nyomtatott éves előfizetés[^\n]*\n{price}\n/ év$"
+     ]
+    },
+    "magyar-hang-pdf-year": {
+     "patterns": [
+      "^Digitális \\(pdf\\) éves előfizetés[^\n]*\n{price}\n/ év$"
+     ]
+    },
+    "magyar-hang-pdf-plusz-year": {
+     "patterns": [
+      "^„Nagyi” \\(pdf\\+Plusz\\) éves előfizetés[^\n]*\n{price}\n/ év$"
+     ]
+    },
+    "magyar-hang-print-plusz-year": {
+     "patterns": [
+      "^„Nagyi” \\(nyomtatott\\+Plusz\\) éves előfizetés[^\n]*\n{price}\n/ év$"
+     ]
+    },
+    "magyar-hang-print-pdf-year": {
+     "patterns": [
+      "^„Nagyi” \\(nyomtatott\\+pdf\\) éves előfizetés[^\n]*\n{price}\n/ év$"
+     ]
+    }
+   }
+  },
+  "disney-plus": {
+   "form": "none",
+   "needsHungary": false,
+   "reason": "the price article is filled in by script, so it needs a browser (and robots.txt closes disneyplus.com/hu-hu to us)"
+  },
+  "kifli-xtra": {
+   "form": "none",
+   "needsHungary": false,
+   "reason": "the price is in a PDF, which needs a PDF reader, and the file server refuses robots.txt"
+  }
+ }
+}

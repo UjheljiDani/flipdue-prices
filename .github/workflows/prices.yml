@@ -1,0 +1,69 @@
+name: Prices
+
+# Never runs for a pull request: it holds the key that the app trusts.
+on:
+  schedule:
+    - cron: "17 4 1 * *" # the 1st of each month, 04:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["catalogue/hu/**", "catalogue/hidden-logos.json"]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: prices
+
+jobs:
+  prices:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Read the prices
+        if: github.event_name != 'push'
+        working-directory: catalogue
+        run: |
+          python3 -m updater --country HU --report "$RUNNER_TEMP/report.md" --issue "$RUNNER_TEMP/issue.md"
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Nothing but dates may differ
+        if: github.event_name != 'push'
+        working-directory: catalogue
+        run: |
+          mkdir "$RUNNER_TEMP/base"
+          git -C .. archive HEAD catalogue/hu | tar -x -C "$RUNNER_TEMP/base"
+          python3 -m updater --only-dates "$RUNNER_TEMP/base/catalogue/hu" hu
+
+      - name: Sign the list
+        env:
+          PRICE_KEY: ${{ secrets.PRICE_KEY }}
+        run: python3 catalogue/signing/publish.py
+
+      - name: Publish it
+        run: |
+          git add catalogue/hu published
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Prices checked and published"
+          git push origin HEAD:main
+
+      - name: List what a person has to check
+        if: github.event_name != 'push'
+        working-directory: catalogue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -m updater --publish-issue "$RUNNER_TEMP/issue.md"
