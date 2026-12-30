@@ -1160,7 +1160,8 @@
   },
   "norton": {
    "form": "none",
-   "reason": "the renewal price list is filled in by script, so it needs a browser"
+   "reason": "the renewal price list is filled in by script, so it needs a browser",
+   "needsHungary": false
   },
   "avast": {
    "form": "text",
