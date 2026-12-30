@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "country": "HU",
- "updatedOn": "2026-12-28",
+ "updatedOn": "2026-12-30",
  "services": [
   {
    "serviceId": "netflix",
@@ -885,7 +885,63 @@
     ]
    },
    "stepsCheckedOn": "2026-12-22",
-   "plans": []
+   "plans": [
+    {
+     "planId": "nintendo-switch-online-month",
+     "name": "Individual (1 month)",
+     "amountMinor": 399,
+     "currency": "EUR",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": true,
+     "sourceUrl": "https://ec.nintendo.com/HU/en/membership",
+     "checkedOn": "2026-12-30"
+    },
+    {
+     "planId": "nintendo-switch-online-year",
+     "name": "Individual (12 months)",
+     "amountMinor": 1999,
+     "currency": "EUR",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": true,
+     "sourceUrl": "https://ec.nintendo.com/HU/en/membership",
+     "checkedOn": "2026-12-30"
+    },
+    {
+     "planId": "nintendo-switch-online-expansion-year",
+     "name": "Individual + Expansion Pack (12 months)",
+     "amountMinor": 3999,
+     "currency": "EUR",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": true,
+     "sourceUrl": "https://ec.nintendo.com/HU/en/membership",
+     "checkedOn": "2026-12-30"
+    },
+    {
+     "planId": "nintendo-switch-online-family-year",
+     "name": "Family (12 months)",
+     "amountMinor": 3499,
+     "currency": "EUR",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": true,
+     "sourceUrl": "https://ec.nintendo.com/HU/en/membership",
+     "checkedOn": "2026-12-30"
+    },
+    {
+     "planId": "nintendo-switch-online-family-expansion-year",
+     "name": "Family + Expansion Pack (12 months)",
+     "amountMinor": 6999,
+     "currency": "EUR",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": true,
+     "sourceUrl": "https://ec.nintendo.com/HU/en/membership",
+     "checkedOn": "2026-12-30"
+    }
+   ]
   },
   {
    "serviceId": "ea-play",
@@ -1142,7 +1198,30 @@
    "helpUrl": null,
    "steps": null,
    "stepsCheckedOn": null,
-   "plans": []
+   "plans": [
+    {
+     "planId": "hvg-hvg360",
+     "name": "hvg360",
+     "amountMinor": 299000,
+     "currency": "HUF",
+     "unit": "month",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://shop.hvg.hu/vasarlas/hvg360/hirdeteses",
+     "checkedOn": "2026-12-30"
+    },
+    {
+     "planId": "hvg-hvg360-year",
+     "name": "hvg360 (yearly)",
+     "amountMinor": 2799000,
+     "currency": "HUF",
+     "unit": "year",
+     "interval": 1,
+     "taxIncluded": null,
+     "sourceUrl": "https://shop.hvg.hu/vasarlas/hvg360/hirdeteses",
+     "checkedOn": "2026-12-30"
+    }
+   ]
   },
   {
    "serviceId": "magyar-hang",

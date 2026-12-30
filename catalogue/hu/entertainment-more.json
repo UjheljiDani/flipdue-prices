@@ -1,4 +1,4 @@
-{"schemaVersion": 1, "country": "HU", "updatedOn": "2026-12-23", "services": [
+{"schemaVersion": 1, "country": "HU", "updatedOn": "2026-12-30", "services": [
 {
  "serviceId": "crunchyroll",
  "name": "Crunchyroll",
@@ -25,7 +25,19 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "filmio-monthly",
+   "name": "Monthly",
+   "amountMinor": 199000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://filmio.hu/elofizetes",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "cinego",
@@ -39,7 +51,30 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "cinego-monthly",
+   "name": "Monthly",
+   "amountMinor": 199000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.cinego.hu/screens/info",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "cinego-year",
+   "name": "Yearly",
+   "amountMinor": 2190000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.cinego.hu/screens/info",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "mubi",
@@ -53,7 +88,41 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "mubi-monthly",
+   "name": "MUBI Classic",
+   "amountMinor": 429000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://mubi.com/en/hu/memberships",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "mubi-year",
+   "name": "MUBI Classic (yearly)",
+   "amountMinor": 3468000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://mubi.com/en/hu/memberships",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "mubi-student",
+   "name": "Student",
+   "amountMinor": 289000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://mubi.com/en/hu/memberships",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "dazn",
@@ -178,7 +247,19 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "twitch-turbo",
+   "name": "Turbo",
+   "amountMinor": 1199,
+   "currency": "USD",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://help.twitch.tv/s/article/turbo-pricing-by-country?language=en_US",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "plex",
@@ -243,7 +324,30 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "canal-plus-now",
+   "name": "Canal+ Now",
+   "amountMinor": 549000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://elofizetek.canalplus.com/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "canal-plus-now-extra",
+   "name": "Canal+ Now Extra",
+   "amountMinor": 699000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://elofizetek.canalplus.com/",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "videoland",
@@ -476,7 +580,30 @@
   ]
  },
  "stepsCheckedOn": "2026-12-23",
- "plans": []
+ "plans": [
+  {
+   "planId": "apple-arcade-monthly",
+   "name": "Monthly",
+   "amountMinor": 279000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.apple.com/hu/apple-arcade/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "apple-arcade-year",
+   "name": "Yearly",
+   "amountMinor": 1899000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.apple.com/hu/apple-arcade/",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "google-play-pass",
@@ -519,7 +646,52 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "ubisoft-plus-classics",
+   "name": "Classics (PC)",
+   "amountMinor": 799,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://store.ubisoft.com/ie/ubisoftplus",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "ubisoft-plus-premium",
+   "name": "Premium",
+   "amountMinor": 1799,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://store.ubisoft.com/ie/ubisoftplus",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "ubisoft-plus-classics-year",
+   "name": "Classics (PC, yearly)",
+   "amountMinor": 7999,
+   "currency": "EUR",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://store.ubisoft.com/ie/ubisoftplus",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "ubisoft-plus-premium-year",
+   "name": "Premium (yearly)",
+   "amountMinor": 17999,
+   "currency": "EUR",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://store.ubisoft.com/ie/ubisoftplus",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "humble-choice",
@@ -565,7 +737,52 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "ffxiv-entry",
+   "name": "Entry (30 days)",
+   "amountMinor": 1099,
+   "currency": "EUR",
+   "unit": "day",
+   "interval": 30,
+   "taxIncluded": null,
+   "sourceUrl": "https://eu.finalfantasyxiv.com/product/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "ffxiv-standard",
+   "name": "Standard (30 days)",
+   "amountMinor": 1299,
+   "currency": "EUR",
+   "unit": "day",
+   "interval": 30,
+   "taxIncluded": null,
+   "sourceUrl": "https://eu.finalfantasyxiv.com/product/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "ffxiv-standard-90",
+   "name": "Standard (90 days)",
+   "amountMinor": 3597,
+   "currency": "EUR",
+   "unit": "day",
+   "interval": 90,
+   "taxIncluded": null,
+   "sourceUrl": "https://eu.finalfantasyxiv.com/product/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "ffxiv-standard-180",
+   "name": "Standard (180 days)",
+   "amountMinor": 6594,
+   "currency": "EUR",
+   "unit": "day",
+   "interval": 180,
+   "taxIncluded": null,
+   "sourceUrl": "https://eu.finalfantasyxiv.com/product/",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "minecraft-realms",
@@ -694,7 +911,19 @@
   ]
  },
  "stepsCheckedOn": "2026-12-23",
- "plans": []
+ "plans": [
+  {
+   "planId": "voiz-monthly",
+   "name": "Monthly",
+   "amountMinor": 599000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://voiz.hu/gyik",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "everand",
@@ -768,7 +997,30 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "portfolio-signature-pro",
+   "name": "Signature PRO",
+   "amountMinor": 299000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://profil.portfolio.hu/elofizetes/csomagok",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "portfolio-signature-ultra",
+   "name": "Signature Ultra",
+   "amountMinor": 599000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://profil.portfolio.hu/elofizetes/csomagok",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "valasz-online",
@@ -782,7 +1034,30 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "valasz-online-olvass",
+   "name": "Olvass velünk",
+   "amountMinor": 170000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.valaszonline.hu/tamogatas/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "valasz-online-beszelgess",
+   "name": "Beszélgess velünk",
+   "amountMinor": 290000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.valaszonline.hu/tamogatas/",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "qubit",
@@ -828,7 +1103,41 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "magyar-narancs-digital",
+   "name": "Digital",
+   "amountMinor": 240000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://magyarnarancs.hu/elofizetes",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "magyar-narancs-digital-year",
+   "name": "Digital (yearly)",
+   "amountMinor": 2690000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://magyarnarancs.hu/elofizetes",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "magyar-narancs-print-digital-year",
+   "name": "Print + digital (yearly)",
+   "amountMinor": 5280000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://magyarnarancs.hu/elofizetes",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "24-hu",
@@ -842,7 +1151,52 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "24-hu-alap",
+   "name": "Alap",
+   "amountMinor": 199000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://extra.24.hu/elofizetes-csomagajanlatok",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "24-hu-csucs",
+   "name": "Csúcs",
+   "amountMinor": 499000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://extra.24.hu/elofizetes-csomagajanlatok",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "24-hu-alap-year",
+   "name": "Alap (yearly)",
+   "amountMinor": 1990000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://extra.24.hu/elofizetes-csomagajanlatok",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "24-hu-csucs-year",
+   "name": "Csúcs (yearly)",
+   "amountMinor": 4990000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://extra.24.hu/elofizetes-csomagajanlatok",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "washington-post",
@@ -872,7 +1226,30 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "guardian-all-access",
+   "name": "All-access digital",
+   "amountMinor": 1400,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://support.theguardian.com/eu/contribute",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "guardian-digital-plus",
+   "name": "Digital plus",
+   "amountMinor": 2000,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://support.theguardian.com/eu/contribute",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "spiegel",

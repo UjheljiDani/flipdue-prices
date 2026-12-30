@@ -1275,6 +1275,244 @@
      ]
     }
    }
+  },
+  "apple-arcade": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "apple-arcade-monthly": {
+     "patterns": [
+      "Az Apple Arcade ára\n{price} havonta vagy"
+     ]
+    },
+    "apple-arcade-year": {
+     "patterns": [
+      "Az Apple Arcade ára\n{other} havonta vagy\n{price} évente"
+     ]
+    }
+   }
+  },
+  "24-hu": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "24-hu-alap": {
+     "patterns": [
+      "^Alap\n{price}\nhavonta$"
+     ]
+    },
+    "24-hu-csucs": {
+     "patterns": [
+      "^Csúcs\n{price}\nhavonta$"
+     ]
+    },
+    "24-hu-alap-year": {
+     "patterns": [
+      "^Éves Alap\n{price}\névente$"
+     ]
+    },
+    "24-hu-csucs-year": {
+     "patterns": [
+      "^Éves Csúcs\n{price}\névente$"
+     ]
+    }
+   }
+  },
+  "hvg": {
+   "form": "none",
+   "needsHungary": false,
+   "reason": "the shop page is filled in by script, so it needs a browser"
+  },
+  "magyar-narancs": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "magyar-narancs-digital": {
+     "patterns": [
+      "^Digitális\n[^\n]*\n{price}/hó$"
+     ]
+    },
+    "magyar-narancs-digital-year": {
+     "patterns": [
+      "^Digitális\n[^\n]*\n{price}/év$"
+     ]
+    },
+    "magyar-narancs-print-digital-year": {
+     "patterns": [
+      "^Nyomtatott \\+ Digitális\n[^\n]*\nDarabszám:\n-\n\\+\n{price}/év$"
+     ]
+    }
+   }
+  },
+  "valasz-online": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "valasz-online-olvass": {
+     "patterns": [
+      "^Olvass velünk\\.\n[^\n]*\n{price}\nhavonta ismétlődő támogatás"
+     ]
+    },
+    "valasz-online-beszelgess": {
+     "patterns": [
+      "^Beszélgess velünk\\.\n[^\n]*\n{price}\nhavonta ismétlődő támogatás"
+     ]
+    }
+   }
+  },
+  "portfolio-signature": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "portfolio-signature-pro": {
+     "patterns": [
+      "^Signature PRO\nHavi {price}$"
+     ]
+    },
+    "portfolio-signature-ultra": {
+     "patterns": [
+      "^Signature Ultra\nHavi {price}$"
+     ]
+    }
+   }
+  },
+  "voiz": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "voiz-monthly": {
+     "patterns": [
+      "korlátlan hangoskönyv hallgatás havi {price}-ba kerül"
+     ]
+    }
+   }
+  },
+  "cinego": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "cinego-monthly": {
+     "patterns": [
+      "az előfizetést javasoljuk, aminek díja {price} havonta"
+     ]
+    },
+    "cinego-year": {
+     "patterns": [
+      "az előfizetést javasoljuk, aminek díja {other} havonta vagy {price} évente"
+     ]
+    }
+   }
+  },
+  "canal-plus": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "canal-plus-now": {
+     "patterns": [
+      "^Canal\\+ Now\n{price}\n/ hó$",
+      "^Canal\\+ Now\n(?:(?!^Canal\\+)[^\n]*\n){0,60}?\\* Az első 12 hónap ára\\. Ezt követően {price} / hó"
+     ]
+    },
+    "canal-plus-now-extra": {
+     "patterns": [
+      "^Canal\\+ Now Extra\n{price}\n/ hó$",
+      "^Canal\\+ Now Extra\n(?:(?!^Canal\\+)[^\n]*\n){0,60}?\\* Az első 12 hónap ára\\. Ezt követően {price} / hó"
+     ]
+    }
+   }
+  },
+  "ffxiv": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "ffxiv-entry": {
+     "patterns": [
+      "^Entry\n30 days\n{other} / {price}$"
+     ]
+    },
+    "ffxiv-standard": {
+     "patterns": [
+      "^Standard\n30 days\n{other} / {price}$"
+     ]
+    },
+    "ffxiv-standard-90": {
+     "patterns": [
+      "^90 days\n{other} / {price}$"
+     ]
+    },
+    "ffxiv-standard-180": {
+     "patterns": [
+      "^180 days\n{other} / {price}$"
+     ]
+    }
+   }
+  },
+  "ubisoft-plus": {
+   "form": "source",
+   "needsHungary": false,
+   "rules": {
+    "ubisoft-plus-classics": {
+     "patterns": [
+      "\"name\":\"Ubisoft\\+ Classics\",\"currency\":\"(?P<currency>[A-Z]{3})\",.{0,500}?\"basePrice\":(?P<amount>[\\d.]+),"
+     ]
+    },
+    "ubisoft-plus-premium": {
+     "patterns": [
+      "\"name\":\"Ubisoft\\+ Premium\",\"currency\":\"(?P<currency>[A-Z]{3})\",.{0,500}?\"basePrice\":(?P<amount>[\\d.]+),"
+     ]
+    },
+    "ubisoft-plus-classics-year": {
+     "patterns": [
+      "\"name\":\"Ubisoft\\+ Classics Yearly\",\"currency\":\"(?P<currency>[A-Z]{3})\",.{0,500}?\"basePrice\":(?P<amount>[\\d.]+),"
+     ]
+    },
+    "ubisoft-plus-premium-year": {
+     "patterns": [
+      "\"name\":\"Ubisoft\\+ Premium Yearly\",\"currency\":\"(?P<currency>[A-Z]{3})\",.{0,500}?\"basePrice\":(?P<amount>[\\d.]+),"
+     ]
+    }
+   }
+  },
+  "twitch": {
+   "form": "none",
+   "needsHungary": false,
+   "reason": "the help article is filled in by script, so it needs a browser"
+  },
+  "guardian": {
+   "form": "none",
+   "needsHungary": false,
+   "reason": "the page is filled in by script, so it needs a browser"
+  },
+  "filmio": {
+   "form": "none",
+   "needsHungary": false,
+   "reason": "the page draws its words as a picture (Flutter), so there is no text to read"
+  },
+  "nintendo-switch-online": {
+   "form": "none",
+   "needsHungary": false,
+   "reason": "the prices are filled in by script, so it needs a browser"
+  },
+  "mubi": {
+   "form": "source",
+   "needsHungary": false,
+   "rules": {
+    "mubi-monthly": {
+     "patterns": [
+      "\"price\":\"{price}\",\"price_in_cents\":\\d+,[^{}]{0,300}?\"selection_key\":\"month\""
+     ]
+    },
+    "mubi-year": {
+     "patterns": [
+      "\"price\":\"{price}\",\"price_in_cents\":\\d+,[^{}]{0,300}?\"selection_key\":\"year\""
+     ]
+    },
+    "mubi-student": {
+     "patterns": [
+      "\"price\":\"{price}\",\"price_in_cents\":\\d+,[^{}]{0,300}?\"selection_key\":\"month_student\""
+     ]
+    }
+   }
   }
  }
 }
