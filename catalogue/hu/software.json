@@ -13,7 +13,19 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "microsoft-copilot-personal",
+   "name": "Microsoft 365 Personal",
+   "amountMinor": 354900,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.microsoft.com/hu-hu/copilot",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "grok",
@@ -88,7 +100,74 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "elevenlabs-starter",
+   "name": "Starter",
+   "amountMinor": 600,
+   "currency": "USD",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": false,
+   "sourceUrl": "https://elevenlabs.io/pricing",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "elevenlabs-starter-year",
+   "name": "Starter (yearly)",
+   "amountMinor": 6000,
+   "currency": "USD",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": false,
+   "sourceUrl": "https://elevenlabs.io/pricing",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "elevenlabs-creator",
+   "name": "Creator",
+   "amountMinor": 2200,
+   "currency": "USD",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": false,
+   "sourceUrl": "https://elevenlabs.io/pricing",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "elevenlabs-creator-year",
+   "name": "Creator (yearly)",
+   "amountMinor": 22000,
+   "currency": "USD",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": false,
+   "sourceUrl": "https://elevenlabs.io/pricing",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "elevenlabs-pro",
+   "name": "Pro",
+   "amountMinor": 9900,
+   "currency": "USD",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": false,
+   "sourceUrl": "https://elevenlabs.io/pricing",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "elevenlabs-pro-year",
+   "name": "Pro (yearly)",
+   "amountMinor": 99000,
+   "currency": "USD",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": false,
+   "sourceUrl": "https://elevenlabs.io/pricing",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "runway",
@@ -317,7 +396,41 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "shopify-basic",
+   "name": "Basic",
+   "amountMinor": 2700,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.shopify.com/hu/pricing",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "shopify-grow",
+   "name": "Grow",
+   "amountMinor": 7400,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.shopify.com/hu/pricing",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "shopify-advanced",
+   "name": "Advanced",
+   "amountMinor": 38400,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.shopify.com/hu/pricing",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "wordpress-com",
@@ -375,7 +488,52 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "billingo-basic-year",
+   "name": "Basic (yearly)",
+   "amountMinor": 2028000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": false,
+   "sourceUrl": "https://www.billingo.hu/arak",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "billingo-standard-year",
+   "name": "Standard (yearly)",
+   "amountMinor": 2988000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": false,
+   "sourceUrl": "https://www.billingo.hu/arak",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "billingo-pro-year",
+   "name": "Pro (yearly)",
+   "amountMinor": 3948000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": false,
+   "sourceUrl": "https://www.billingo.hu/arak",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "billingo-business-year",
+   "name": "Business (yearly)",
+   "amountMinor": 4799000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": false,
+   "sourceUrl": "https://www.billingo.hu/arak",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "szamlazz-hu",
@@ -391,7 +549,74 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "szamlazz-hu-start",
+   "name": "#start",
+   "amountMinor": 252700,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://www.szamlazz.hu/csomagok-es-arak",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "szamlazz-hu-start-year",
+   "name": "#start (yearly)",
+   "amountMinor": 2575600,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://www.szamlazz.hu/csomagok-es-arak",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "szamlazz-hu-digital",
+   "name": "#digital",
+   "amountMinor": 367000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://www.szamlazz.hu/csomagok-es-arak",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "szamlazz-hu-digital-year",
+   "name": "#digital (yearly)",
+   "amountMinor": 3794800,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://www.szamlazz.hu/csomagok-es-arak",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "szamlazz-hu-profi",
+   "name": "#profi",
+   "amountMinor": 481300,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://www.szamlazz.hu/csomagok-es-arak",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "szamlazz-hu-profi-year",
+   "name": "#profi (yearly)",
+   "amountMinor": 5014000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://www.szamlazz.hu/csomagok-es-arak",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "slack",
@@ -540,7 +765,30 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "obsidian-sync",
+   "name": "Sync",
+   "amountMinor": 500,
+   "currency": "USD",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://obsidian.md/pricing",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "obsidian-publish",
+   "name": "Publish",
+   "amountMinor": 1000,
+   "currency": "USD",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://obsidian.md/pricing",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "goodnotes",
@@ -649,7 +897,30 @@
   ]
  },
  "stepsCheckedOn": "2026-12-23",
- "plans": []
+ "plans": [
+  {
+   "planId": "bitwarden-premium-year",
+   "name": "Premium (yearly)",
+   "amountMinor": 1980,
+   "currency": "USD",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": false,
+   "sourceUrl": "https://bitwarden.com/pricing/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "bitwarden-families-year",
+   "name": "Families (yearly)",
+   "amountMinor": 4788,
+   "currency": "USD",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": false,
+   "sourceUrl": "https://bitwarden.com/pricing/",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "expressvpn",
@@ -709,7 +980,19 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "mullvad-monthly",
+   "name": "Monthly",
+   "amountMinor": 500,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://mullvad.net/en/pricing",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "eset",
@@ -725,7 +1008,63 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "eset-essential-1",
+   "name": "Essential, 1 device (yearly)",
+   "amountMinor": 1590000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.eset.com/hu/otthoni/csomagok/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "eset-essential-3",
+   "name": "Essential, 3 devices (yearly)",
+   "amountMinor": 2789900,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.eset.com/hu/otthoni/csomagok/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "eset-premium-1",
+   "name": "Premium, 1 device (yearly)",
+   "amountMinor": 1990000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.eset.com/hu/otthoni/csomagok/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "eset-premium-3",
+   "name": "Premium, 3 devices (yearly)",
+   "amountMinor": 3090000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.eset.com/hu/otthoni/csomagok/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "eset-ultimate-5",
+   "name": "Ultimate, 5 devices (yearly)",
+   "amountMinor": 4780000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.eset.com/hu/otthoni/csomagok/",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "bitdefender",
@@ -755,7 +1094,52 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "norton-antivirus-plus",
+   "name": "AntiVirus Plus (yearly)",
+   "amountMinor": 3999,
+   "currency": "EUR",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://hu.norton.com/pricing",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "norton-360-standard",
+   "name": "360 Standard (yearly)",
+   "amountMinor": 7999,
+   "currency": "EUR",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://hu.norton.com/pricing",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "norton-360-deluxe",
+   "name": "360 Deluxe (yearly)",
+   "amountMinor": 10999,
+   "currency": "EUR",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://hu.norton.com/pricing",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "norton-360-premium",
+   "name": "360 Premium (yearly)",
+   "amountMinor": 11999,
+   "currency": "EUR",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://hu.norton.com/pricing",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "mcafee",
@@ -785,7 +1169,52 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "avast-premium-security",
+   "name": "Premium Security, 1 PC (yearly)",
+   "amountMinor": 1679000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.avast.com/hu-hu/store",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "avast-premium-security-10",
+   "name": "Premium Security, 10 devices (yearly)",
+   "amountMinor": 2239000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.avast.com/hu-hu/store",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "avast-ultimate",
+   "name": "Ultimate, 1 PC (yearly)",
+   "amountMinor": 2799000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.avast.com/hu-hu/store",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "avast-ultimate-10",
+   "name": "Ultimate, 10 devices (yearly)",
+   "amountMinor": 3499000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.avast.com/hu-hu/store",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "avg",
@@ -890,7 +1319,30 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "ynab-monthly",
+   "name": "Monthly",
+   "amountMinor": 1499,
+   "currency": "USD",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": false,
+   "sourceUrl": "https://www.ynab.com/pricing",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "ynab-yearly",
+   "name": "Yearly",
+   "amountMinor": 10900,
+   "currency": "USD",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": false,
+   "sourceUrl": "https://www.ynab.com/pricing",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "wallet-budgetbakers",
@@ -978,7 +1430,74 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "fastmail-individual",
+   "name": "Individual",
+   "amountMinor": 240000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://www.fastmail.com/pricing/hu/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "fastmail-individual-year",
+   "name": "Individual (yearly)",
+   "amountMinor": 2400000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://www.fastmail.com/pricing/hu/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "fastmail-duo",
+   "name": "Duo",
+   "amountMinor": 400000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://www.fastmail.com/pricing/hu/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "fastmail-duo-year",
+   "name": "Duo (yearly)",
+   "amountMinor": 3840000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://www.fastmail.com/pricing/hu/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "fastmail-family",
+   "name": "Family",
+   "amountMinor": 560000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://www.fastmail.com/pricing/hu/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "fastmail-family-year",
+   "name": "Family (yearly)",
+   "amountMinor": 5280000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://www.fastmail.com/pricing/hu/",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "mega",
@@ -1074,7 +1593,30 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "onedrive-basic",
+   "name": "Microsoft 365 Basic",
+   "amountMinor": 53900,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/onedrive/onedrive-plans-and-pricing",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "onedrive-basic-year",
+   "name": "Microsoft 365 Basic (yearly)",
+   "amountMinor": 538900,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/onedrive/onedrive-plans-and-pricing",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "godaddy",

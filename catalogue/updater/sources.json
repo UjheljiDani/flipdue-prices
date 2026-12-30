@@ -598,6 +598,683 @@
    "form": "none",
    "needsHungary": false,
    "reason": "the price is in a PDF, which needs a PDF reader, and the file server refuses robots.txt"
+  },
+  "one-hu": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "one-hu-s": {
+     "patterns": [
+      "^Tarifa S\n{price}\n/hó"
+     ]
+    },
+    "one-hu-m": {
+     "patterns": [
+      "^Tarifa M\n{price}\n/hó"
+     ]
+    },
+    "one-hu-z": {
+     "patterns": [
+      "^Tarifa Z\n{price}\n/hó"
+     ]
+    },
+    "one-hu-l": {
+     "patterns": [
+      "^Tarifa L\n{price}\n/hó"
+     ]
+    },
+    "one-hu-xl": {
+     "patterns": [
+      "^Tarifa XL\n{price}\n/hó"
+     ]
+    },
+    "one-hu-xxl": {
+     "patterns": [
+      "^Tarifa XXL\n{price}\n/hó"
+     ]
+    }
+   }
+  },
+  "yettel": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "yettel-start": {
+     "patterns": [
+      "^Yettel Start\nHűségkedvezmény\n11 hónapos hűségvállalás esetén {price} helyett {other}"
+     ]
+    },
+    "yettel-prime-xs": {
+     "patterns": [
+      "^Yettel Prime XS\nHűségkedvezmény\n11 hónapos hűségvállalás esetén {price} helyett {other}",
+      "^Yettel Prime XS\n{price}\n/hó\núj előfizetés esetén, 24 hónap hűséggel"
+     ]
+    },
+    "yettel-prime-s": {
+     "patterns": [
+      "^Yettel Prime S\nHűségkedvezmény\n11 hónapos hűségvállalás esetén {price} helyett {other}",
+      "^Yettel Prime S\n{price}\n/hó\núj előfizetés esetén, 24 hónap hűséggel"
+     ]
+    },
+    "yettel-prime-m": {
+     "patterns": [
+      "^Yettel Prime M\nHűségkedvezmény\n11 hónapos hűségvállalás esetén {price} helyett {other}",
+      "^Yettel Prime M\n{price}\n/hó\núj előfizetés esetén, 24 hónap hűséggel"
+     ]
+    },
+    "yettel-prime-l": {
+     "patterns": [
+      "^Yettel Prime L\nHűségkedvezmény\n11 hónapos hűségvállalás esetén {price} helyett {other}",
+      "^Yettel Prime L\n{price}\n/hó\núj előfizetés esetén, 24 hónap hűséggel"
+     ]
+    },
+    "yettel-prime-xxl": {
+     "patterns": [
+      "^Yettel Prime XXL\nHűségkedvezmény\n11 hónapos hűségvállalás esetén {price} helyett {other}",
+      "^Yettel Prime XXL\n{price}\n/hó\núj előfizetés esetén, 24 hónap hűséggel"
+     ]
+    }
+   }
+  },
+  "netfone": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "netfone-unlimited-100gb": {
+     "patterns": [
+      "^Korlátlan\n100GB\n{price}/hó\nKorlátlan beszélgetés belföldön\n100GB internet"
+     ]
+    },
+    "netfone-unlimited-50gb": {
+     "patterns": [
+      "^Korlátlan\n50GB\n{price}/hó\nKorlátlan beszélgetés belföldön\n50GB internet"
+     ]
+    },
+    "netfone-unlimited-20gb": {
+     "patterns": [
+      "^Korlátlan\n20GB\n{price}/hó\nKorlátlan beszélgetés belföldön\n20GB internet"
+     ]
+    },
+    "netfone-unlimited-4gb": {
+     "patterns": [
+      "^Korlátlan\n4GB\n{price}/hó\nKorlátlan beszélgetés belföldön\n4GB internet"
+     ]
+    },
+    "netfone-unlimited-1gb": {
+     "patterns": [
+      "^Korlátlan\n1GB\n{price}/hó\nKorlátlan beszélgetés belföldön\n1GB internet"
+     ]
+    }
+   },
+   "require": [
+    "^Az árak tartalmazzák az Általános Forgalmi Adót"
+   ]
+  },
+  "telekom": {
+   "form": "none",
+   "needsHungary": false,
+   "reason": "the web shop page is filled in by script, so it needs a browser"
+  },
+  "budapestgo": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "budapestgo-monthly": {
+     "patterns": [
+      "^Havi Budapest-bérlet\n{price}$"
+     ]
+    },
+    "budapestgo-quarterly": {
+     "patterns": [
+      "^Negyedéves Budapest-bérlet\n{price}$"
+     ]
+    },
+    "budapestgo-yearly": {
+     "patterns": [
+      "^Kedvezményes éves Budapest-bérlet\n{price}$"
+     ]
+    },
+    "budapestgo-student": {
+     "patterns": [
+      "^Havi Budapest-bérlet felsőoktatásban tanulóknak\n{price}$",
+      "^Havi Budapest-bérlet közoktatásban tanulóknak\n{price}$"
+     ]
+    },
+    "budapestgo-senior": {
+     "patterns": [
+      "^Havi Budapest-bérlet nyugdíjasoknak\n{price}$"
+     ]
+    }
+   }
+  },
+  "mav": {
+   "form": "none",
+   "needsHungary": false,
+   "reason": "the pass prices are in a PDF, which needs a PDF reader; only the START Klub card is on a web page"
+  },
+  "life1": {
+   "form": "source",
+   "needsHungary": false,
+   "rules": {
+    "life1-corvin-1": {
+     "patterns": [
+      "\"name\":\"1 H\\\\u00d3NAP\",\"basePrice\":\"{price}\""
+     ]
+    },
+    "life1-corvin-3": {
+     "patterns": [
+      "\"name\":\"3 H\\\\u00d3NAP\",\"basePrice\":\"{price}\""
+     ]
+    },
+    "life1-allee-1": {
+     "patterns": [
+      "\"name\":\"1 h\\\\u00f3nap\",\"basePrice\":\"{price}\""
+     ]
+    },
+    "life1-allee-3": {
+     "patterns": [
+      "\"name\":\"3 h\\\\u00f3nap\",\"basePrice\":\"{price}\""
+     ]
+    }
+   }
+  },
+  "magyar-autoklub": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "magyar-autoklub-standard": {
+     "patterns": [
+      "^Belépési díj\n{price}/év helyett:"
+     ]
+    },
+    "magyar-autoklub-standard-partner": {
+     "patterns": [
+      "^Standard Társtagság\n{gap}Belépési díj:\n{price}/év"
+     ]
+    },
+    "magyar-autoklub-komfort": {
+     "patterns": [
+      "^Komfort Klubtagság\n{gap}Belépési díj:\n{price}/év"
+     ]
+    },
+    "magyar-autoklub-bonusz": {
+     "patterns": [
+      "^Bónusz Klubtagság\n{gap}Belépési díj:\n{price}/év"
+     ]
+    },
+    "magyar-autoklub-youth": {
+     "patterns": [
+      "^Ifjúsági Klubtagság\n{gap}Belépési díj:\n{price}/év"
+     ]
+    }
+   }
+  },
+  "apple-one": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "apple-one-individual": {
+     "patterns": [
+      "^Egyéni\n{price}\n/hó\nhavonta"
+     ]
+    },
+    "apple-one-family": {
+     "patterns": [
+      "^Családi\n{price}\n/hó\nhavonta"
+     ]
+    }
+   }
+  },
+  "oura": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "oura-monthly": {
+     "patterns": [
+      "{price}/month or {other}/annually after tax for EU members"
+     ]
+    },
+    "oura-yearly": {
+     "patterns": [
+      "{other}/month or {price}/annually after tax for EU members"
+     ]
+    }
+   }
+  },
+  "zwift": {
+   "form": "source",
+   "needsHungary": false,
+   "rules": {
+    "zwift-monthly": {
+     "patterns": [
+      "&gt;European Union&lt;/td&gt;.{0,20}?(?:(?!&lt;/t[dr]).){0,1500}&gt;{price}&lt;/td&gt;"
+     ]
+    },
+    "zwift-yearly": {
+     "patterns": [
+      "&gt;European Union&lt;/td&gt;.{0,20}?(?:(?!&lt;/t[dr]).){0,1500}&gt;{other}&lt;/td&gt;.{0,20}?(?:(?!&lt;/t[dr]).){0,1500}&gt;{price}&lt;/td&gt;"
+     ]
+    },
+    "zwift-plus": {
+     "patterns": [
+      "&gt;European Union&lt;/td&gt;.{0,20}?(?:(?!&lt;/t[dr]).){0,1500}&gt;{other}&lt;/td&gt;.{0,20}?(?:(?!&lt;/t[dr]).){0,1500}&gt;{other}&lt;/td&gt;.{0,20}?(?:(?!&lt;/t[dr]).){0,1500}&gt;{price}&lt;/td&gt;"
+     ]
+    },
+    "zwift-plus-yearly": {
+     "patterns": [
+      "&gt;European Union&lt;/td&gt;.{0,20}?(?:(?!&lt;/t[dr]).){0,1500}&gt;{other}&lt;/td&gt;.{0,20}?(?:(?!&lt;/t[dr]).){0,1500}&gt;{other}&lt;/td&gt;.{0,20}?(?:(?!&lt;/t[dr]).){0,1500}&gt;{other}&lt;/td&gt;.{0,20}?(?:(?!&lt;/t[dr]).){0,1500}&gt;{price}&lt;/td&gt;"
+     ]
+    }
+   }
+  },
+  "aycm": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "aycm-s": {
+     "patterns": [
+      "^MOVE\\n{price}/hó/fő"
+     ]
+    },
+    "aycm-m": {
+     "patterns": [
+      "^FLOW\\n{price}/hó/fő"
+     ]
+    },
+    "aycm-l": {
+     "patterns": [
+      "^ACTIVE\\n{price}/hó/fő"
+     ]
+    },
+    "aycm-xl": {
+     "patterns": [
+      "^EXPLORE\\n{price}/hó/fő"
+     ]
+    },
+    "aycm-xxl": {
+     "patterns": [
+      "^PLUS\\n{price}/hó/fő"
+     ]
+    },
+    "aycm-3xl": {
+     "patterns": [
+      "^RECOVERY\\n{price}/hó/fő"
+     ]
+    }
+   }
+  },
+  "proton": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "proton-mail-plus": {
+     "patterns": [
+      "^Proton Mail Plus\\nPricing\\n: {price}/month or {other} for one year"
+     ]
+    },
+    "proton-mail-plus-year": {
+     "patterns": [
+      "^Proton Mail Plus\\nPricing\\n: {other}/month or {price} for one year"
+     ]
+    },
+    "proton-unlimited": {
+     "patterns": [
+      "^Proton Unlimited\\nPricing\\n: {price}/month or {other} for one year"
+     ]
+    },
+    "proton-unlimited-year": {
+     "patterns": [
+      "^Proton Unlimited\\nPricing\\n: {other}/month or {price} for one year"
+     ]
+    },
+    "proton-duo": {
+     "patterns": [
+      "^Proton Duo\\nPricing\\n: {price}/month or {other} for one year"
+     ]
+    },
+    "proton-duo-year": {
+     "patterns": [
+      "^Proton Duo\\nPricing\\n: {other}/month or {price} for one year"
+     ]
+    }
+   }
+  },
+  "1password": {
+   "form": "source",
+   "needsHungary": false,
+   "rules": {
+    "1password-individual": {
+     "patterns": [
+      "Pricing - Individual EUR[^\"\\\\]*\\\\*\".{0,1500}?\\\\*\"priceMonthly\\\\*\":\\\\*\"{price}\\\\*\""
+     ]
+    },
+    "1password-families": {
+     "patterns": [
+      "Pricing - Families EUR[^\"\\\\]*\\\\*\".{0,1500}?\\\\*\"priceMonthly\\\\*\":\\\\*\"{price}\\\\*\""
+     ]
+    }
+   }
+  },
+  "billingo": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "billingo-basic-year": {
+     "patterns": [
+      "^Basic\\n[^\\n]+\\n{other}\\n\\+ ÁFA / hó\\n{price} \\+ ÁFA / év"
+     ]
+    },
+    "billingo-standard-year": {
+     "patterns": [
+      "^Standard\\n[^\\n]+\\n{other}\\n\\+ ÁFA / hó\\n{price} \\+ ÁFA / év"
+     ]
+    },
+    "billingo-pro-year": {
+     "patterns": [
+      "^Pro\\n[^\\n]+\\n{other}\\n\\+ ÁFA / hó\\n{price} \\+ ÁFA / év"
+     ]
+    },
+    "billingo-business-year": {
+     "patterns": [
+      "^Business\\n[^\\n]+\\n{other}\\n\\+ ÁFA / hó\\n{price} \\+ ÁFA / év"
+     ]
+    }
+   }
+  },
+  "szamlazz-hu": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "szamlazz-hu-start": {
+     "patterns": [
+      "^#start\\n{other}\\n{price}\\n{other}\\n{other}\\n{other}\\n{other}$"
+     ]
+    },
+    "szamlazz-hu-start-year": {
+     "patterns": [
+      "^#start\\n{other}\\n{other}\\n{other}\\n{other}\\n{other}\\n{price}$"
+     ]
+    },
+    "szamlazz-hu-digital": {
+     "patterns": [
+      "^#digital\\n{other}\\n{price}\\n{other}\\n{other}\\n{other}\\n{other}$"
+     ]
+    },
+    "szamlazz-hu-digital-year": {
+     "patterns": [
+      "^#digital\\n{other}\\n{other}\\n{other}\\n{other}\\n{other}\\n{price}$"
+     ]
+    },
+    "szamlazz-hu-profi": {
+     "patterns": [
+      "^#profi\\n{other}\\n{price}\\n{other}\\n{other}\\n{other}\\n{other}$"
+     ]
+    },
+    "szamlazz-hu-profi-year": {
+     "patterns": [
+      "^#profi\\n{other}\\n{other}\\n{other}\\n{other}\\n{other}\\n{price}$"
+     ]
+    }
+   },
+   "require": [
+    "^Bruttó előfizetési díj egy hónapra\nÉves előfizetés esetén",
+    "^Bruttó előfizetési díj 12 hónapra\n#free"
+   ]
+  },
+  "shopify": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "shopify-basic": {
+     "patterns": [
+      "^Basic\\n{other}\\n/hó\\n{price}\\n/hó"
+     ]
+    },
+    "shopify-grow": {
+     "patterns": [
+      "^Grow\\n{other}\\n/hó\\n{price}\\n/hó"
+     ]
+    },
+    "shopify-advanced": {
+     "patterns": [
+      "^Advanced\\n{other}\\n/hó\\n{price}\\n/hó"
+     ]
+    }
+   }
+  },
+  "elevenlabs": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "elevenlabs-starter": {
+     "patterns": [
+      "^Starter\\n(?:Popular\\n)?Billed monthly\\n(?:{other}\\nfirst month\\nThen )?{price}(?: per month|\\n/mo)"
+     ]
+    },
+    "elevenlabs-starter-year": {
+     "patterns": [
+      "^Starter\\n(?:Popular\\n)?Billed monthly\\n(?:[^\\n]*\\n){0,4}?Billed yearly, {price} a year"
+     ]
+    },
+    "elevenlabs-creator": {
+     "patterns": [
+      "^Creator\\n(?:Popular\\n)?Billed monthly\\n(?:{other}\\nfirst month\\nThen )?{price}(?: per month|\\n/mo)"
+     ]
+    },
+    "elevenlabs-creator-year": {
+     "patterns": [
+      "^Creator\\n(?:Popular\\n)?Billed monthly\\n(?:[^\\n]*\\n){0,4}?Billed yearly, {price} a year"
+     ]
+    },
+    "elevenlabs-pro": {
+     "patterns": [
+      "^Pro\\n(?:Popular\\n)?Billed monthly\\n(?:{other}\\nfirst month\\nThen )?{price}(?: per month|\\n/mo)"
+     ]
+    },
+    "elevenlabs-pro-year": {
+     "patterns": [
+      "^Pro\\n(?:Popular\\n)?Billed monthly\\n(?:[^\\n]*\\n){0,4}?Billed yearly, {price} a year"
+     ]
+    }
+   },
+   "require": [
+    "all other customers pay in USD"
+   ]
+  },
+  "bitwarden": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "bitwarden-premium-year": {
+     "patterns": [
+      "^Premium\\n\\$\\n[\\d.]+\\nper month\\nBilled annually at\\n{price}"
+     ]
+    },
+    "bitwarden-families-year": {
+     "patterns": [
+      "^Families\\n\\$\\n[\\d.]+\\nper month\\nUp to 6 users\\nBilled annually at\\n{price}"
+     ]
+    }
+   },
+   "require": [
+    "^Pricing shown in USD"
+   ]
+  },
+  "microsoft-copilot": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "microsoft-copilot-personal": {
+     "patterns": [
+      "^Szerezze be a Copilotot irodai alkalmazásokkal és felhőtárhellyel\\.\\n{price}\\n/hónap"
+     ]
+    }
+   }
+  },
+  "onedrive": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "onedrive-basic": {
+     "patterns": [
+      "^Microsoft 365 Alapverzió\\n[^\\n]*\\n{price}\\n/hónap"
+     ]
+    },
+    "onedrive-basic-year": {
+     "patterns": [
+      "^Microsoft 365 Alapverzió\\n[^\\n]*\\n{price}\\n/év"
+     ]
+    }
+   }
+  },
+  "eset": {
+   "form": "source",
+   "needsHungary": false,
+   "rules": {
+    "eset-essential-1": {
+     "patterns": [
+      "webshop\\?prod=330&years=1&seats=1\",.{0,300}?\"price\":\"<span data-price=\\\\\"{price}\\\\\""
+     ]
+    },
+    "eset-essential-3": {
+     "patterns": [
+      "webshop\\?prod=330&years=1&seats=3\",.{0,300}?\"price\":\"<span data-price=\\\\\"{price}\\\\\""
+     ]
+    },
+    "eset-premium-1": {
+     "patterns": [
+      "webshop\\?prod=332&years=1&seats=1\",.{0,300}?\"price\":\"<span data-price=\\\\\"{price}\\\\\""
+     ]
+    },
+    "eset-premium-3": {
+     "patterns": [
+      "webshop\\?prod=332&years=1&seats=3\",.{0,300}?\"price\":\"<span data-price=\\\\\"{price}\\\\\""
+     ]
+    },
+    "eset-ultimate-5": {
+     "patterns": [
+      "webshop\\?prod=334&years=1&seats=5\",.{0,300}?\"price\":\"<span data-price=\\\\\"{price}\\\\\""
+     ]
+    }
+   }
+  },
+  "norton": {
+   "form": "none",
+   "reason": "the renewal price list is filled in by script, so it needs a browser"
+  },
+  "avast": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "avast-premium-security": {
+     "patterns": [
+      "^Premium Security\\n1 Windows PC\\n\\+\\n1 mobileszköz ingyenesen\\n(?:[^\\n]*\\n){0,14}?A megtakarítás a megújítási árhoz képest értendő \\({price}/év\\)"
+     ]
+    },
+    "avast-premium-security-10": {
+     "patterns": [
+      "^Premium Security\\n10 eszköz\\n(?:[^\\n]*\\n){0,14}?A megtakarítás a megújítási árhoz képest értendő \\({price}/év\\)"
+     ]
+    },
+    "avast-ultimate": {
+     "patterns": [
+      "^Ultimate\\n1 Windows PC\\n\\+\\n1 mobileszköz ingyenesen\\n(?:[^\\n]*\\n){0,14}?A megtakarítás a megújítási árhoz képest értendő \\({price}/év\\)"
+     ]
+    },
+    "avast-ultimate-10": {
+     "patterns": [
+      "^Ultimate\\n10 eszköz\\n(?:[^\\n]*\\n){0,14}?A megtakarítás a megújítási árhoz képest értendő \\({price}/év\\)"
+     ]
+    }
+   }
+  },
+  "fastmail": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "fastmail-individual": {
+     "patterns": [
+      "^Individual\\n[^\\n]*\\n[^\\n]*\\n{price}\\nper month\\nPay yearly"
+     ]
+    },
+    "fastmail-individual-year": {
+     "patterns": [
+      "^Individual\\n[^\\n]*\\n[^\\n]*\\n{other}\\nper month\\nPay yearly[^\\n]*\\n{other}\\nper month\\n{price} for 12 months"
+     ]
+    },
+    "fastmail-duo": {
+     "patterns": [
+      "^Duo\\n[^\\n]*\\n[^\\n]*\\n{price}\\nper month\\nPay yearly"
+     ]
+    },
+    "fastmail-duo-year": {
+     "patterns": [
+      "^Duo\\n[^\\n]*\\n[^\\n]*\\n{other}\\nper month\\nPay yearly[^\\n]*\\n{other}\\nper month\\n{price} for 12 months"
+     ]
+    },
+    "fastmail-family": {
+     "patterns": [
+      "^Family\\n[^\\n]*\\n[^\\n]*\\n{price}\\nper month\\nPay yearly"
+     ]
+    },
+    "fastmail-family-year": {
+     "patterns": [
+      "^Family\\n[^\\n]*\\n[^\\n]*\\n{other}\\nper month\\nPay yearly[^\\n]*\\n{other}\\nper month\\n{price} for 12 months"
+     ]
+    }
+   },
+   "require": [
+    "^All prices are tax-inclusive"
+   ]
+  },
+  "mullvad": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "mullvad-monthly": {
+     "patterns": [
+      "^1 month\\n{price}\\nper month"
+     ]
+    }
+   },
+   "require": [
+    "one flat monthly rate.*Including VAT"
+   ]
+  },
+  "ynab": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "ynab-monthly": {
+     "patterns": [
+      "^Monthly Plan\\n{price}\\*/month"
+     ]
+    },
+    "ynab-yearly": {
+     "patterns": [
+      "{price}\\* paid annually"
+     ]
+    }
+   },
+   "require": [
+    "^\\*plus tax where applicable"
+   ]
+  },
+  "obsidian": {
+   "form": "text",
+   "needsHungary": false,
+   "rules": {
+    "obsidian-sync": {
+     "patterns": [
+      "^Sync\\n{other}\\nPer user, per month, billed annually\\n{price}\\nPer user, per month, billed monthly"
+     ]
+    },
+    "obsidian-publish": {
+     "patterns": [
+      "^Publish\\n{other}\\nPer site, per month, billed annually\\n{price}\\nPer site, per month, billed monthly"
+     ]
+    }
+   }
   }
  }
 }

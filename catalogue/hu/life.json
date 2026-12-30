@@ -1,4 +1,4 @@
-{"schemaVersion": 1, "country": "HU", "updatedOn": "2026-12-23", "services": [
+{"schemaVersion": 1, "country": "HU", "updatedOn": "2026-12-28", "services": [
 {
  "serviceId": "babbel",
  "name": "Babbel",
@@ -266,7 +266,52 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "zwift-monthly",
+   "name": "Zwift",
+   "amountMinor": 1999,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://support.zwift.com/en_us/pricing-and-billing-faq-HygeG0ybH7",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "zwift-yearly",
+   "name": "Zwift (yearly)",
+   "amountMinor": 19999,
+   "currency": "EUR",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://support.zwift.com/en_us/pricing-and-billing-faq-HygeG0ybH7",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "zwift-plus",
+   "name": "Zwift Plus",
+   "amountMinor": 2999,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://support.zwift.com/en_us/pricing-and-billing-faq-HygeG0ybH7",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "zwift-plus-yearly",
+   "name": "Zwift Plus (yearly)",
+   "amountMinor": 29999,
+   "currency": "EUR",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://support.zwift.com/en_us/pricing-and-billing-faq-HygeG0ybH7",
+   "checkedOn": "2026-12-28"
+  }
+ ]
 },
 {
  "serviceId": "myfitnesspal",
@@ -328,7 +373,30 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "oura-monthly",
+   "name": "Monthly",
+   "amountMinor": 599,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://ouraring.com/membership",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "oura-yearly",
+   "name": "Yearly",
+   "amountMinor": 6999,
+   "currency": "EUR",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://ouraring.com/membership",
+   "checkedOn": "2026-12-28"
+  }
+ ]
 },
 {
  "serviceId": "flo",
@@ -456,7 +524,52 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "life1-corvin-1",
+   "name": "Corvin, Etele, Nyugati: 1 month",
+   "amountMinor": 3649900,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://life1.hu/berletvasarlas-corvin/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "life1-corvin-3",
+   "name": "Corvin, Etele, Nyugati: 3 months",
+   "amountMinor": 9599900,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 3,
+   "taxIncluded": null,
+   "sourceUrl": "https://life1.hu/berletvasarlas-corvin/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "life1-allee-1",
+   "name": "Allee, Váci35: 1 month",
+   "amountMinor": 3099900,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://life1.hu/berletvasarlas-allee/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "life1-allee-3",
+   "name": "Allee, Váci35: 3 months",
+   "amountMinor": 8399900,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 3,
+   "taxIncluded": null,
+   "sourceUrl": "https://life1.hu/berletvasarlas-allee/",
+   "checkedOn": "2026-12-28"
+  }
+ ]
 },
 {
  "serviceId": "cutler",
@@ -644,7 +757,52 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "telekom-net-s-mobil-s",
+   "name": "Net S + Mobil S",
+   "amountMinor": 544000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.telekom.hu/webshop/szolgaltatasok/mobil",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "telekom-net-m-mobil-s",
+   "name": "Net M + Mobil S",
+   "amountMinor": 952000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.telekom.hu/webshop/szolgaltatasok/mobil",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "telekom-net-s-mobil-l",
+   "name": "Net S + Mobil L",
+   "amountMinor": 1094000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.telekom.hu/webshop/szolgaltatasok/mobil",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "telekom-net-l-mobil-l",
+   "name": "Net L + Mobil L",
+   "amountMinor": 1859000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.telekom.hu/webshop/szolgaltatasok/mobil",
+   "checkedOn": "2026-12-28"
+  }
+ ]
 },
 {
  "serviceId": "yettel",
@@ -660,7 +818,74 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "yettel-start",
+   "name": "Start",
+   "amountMinor": 549000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.yettel.hu/prime-tarifa",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "yettel-prime-xs",
+   "name": "Prime XS",
+   "amountMinor": 999000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.yettel.hu/prime-tarifa",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "yettel-prime-s",
+   "name": "Prime S",
+   "amountMinor": 1299000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.yettel.hu/prime-tarifa",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "yettel-prime-m",
+   "name": "Prime M",
+   "amountMinor": 1599000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.yettel.hu/prime-tarifa",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "yettel-prime-l",
+   "name": "Prime L",
+   "amountMinor": 1949000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.yettel.hu/prime-tarifa",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "yettel-prime-xxl",
+   "name": "Prime XXL",
+   "amountMinor": 2549000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.yettel.hu/prime-tarifa",
+   "checkedOn": "2026-12-28"
+  }
+ ]
 },
 {
  "serviceId": "one-hu",
@@ -676,7 +901,74 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "one-hu-s",
+   "name": "Tarifa S",
+   "amountMinor": 399000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.one.hu/mobilszolgaltatasok/mobil-elofizetes",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "one-hu-m",
+   "name": "Tarifa M",
+   "amountMinor": 649000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.one.hu/mobilszolgaltatasok/mobil-elofizetes",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "one-hu-z",
+   "name": "Tarifa Z",
+   "amountMinor": 699000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.one.hu/mobilszolgaltatasok/mobil-elofizetes",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "one-hu-l",
+   "name": "Tarifa L",
+   "amountMinor": 999000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.one.hu/mobilszolgaltatasok/mobil-elofizetes",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "one-hu-xl",
+   "name": "Tarifa XL",
+   "amountMinor": 1399000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.one.hu/mobilszolgaltatasok/mobil-elofizetes",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "one-hu-xxl",
+   "name": "Tarifa XXL",
+   "amountMinor": 1499000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.one.hu/mobilszolgaltatasok/mobil-elofizetes",
+   "checkedOn": "2026-12-28"
+  }
+ ]
 },
 {
  "serviceId": "netfone",
@@ -690,7 +982,63 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "netfone-unlimited-100gb",
+   "name": "Unlimited calls, 100 GB",
+   "amountMinor": 789000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://netfone.hu/mobil-szolgaltatas",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "netfone-unlimited-50gb",
+   "name": "Unlimited calls, 50 GB",
+   "amountMinor": 689000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://netfone.hu/mobil-szolgaltatas",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "netfone-unlimited-20gb",
+   "name": "Unlimited calls, 20 GB",
+   "amountMinor": 649000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://netfone.hu/mobil-szolgaltatas",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "netfone-unlimited-4gb",
+   "name": "Unlimited calls, 4 GB",
+   "amountMinor": 599000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://netfone.hu/mobil-szolgaltatas",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "netfone-unlimited-1gb",
+   "name": "Unlimited calls, 1 GB",
+   "amountMinor": 499000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": true,
+   "sourceUrl": "https://netfone.hu/mobil-szolgaltatas",
+   "checkedOn": "2026-12-28"
+  }
+ ]
 },
 {
  "serviceId": "tarr",
@@ -935,7 +1283,63 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "budapestgo-monthly",
+   "name": "Budapest monthly pass",
+   "amountMinor": 895000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://bkk.hu/jegyek-es-berletek/arak/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "budapestgo-quarterly",
+   "name": "Budapest quarterly pass",
+   "amountMinor": 2685000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 3,
+   "taxIncluded": null,
+   "sourceUrl": "https://bkk.hu/jegyek-es-berletek/arak/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "budapestgo-yearly",
+   "name": "Budapest yearly pass",
+   "amountMinor": 9995000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://bkk.hu/jegyek-es-berletek/arak/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "budapestgo-student",
+   "name": "Budapest monthly pass (student)",
+   "amountMinor": 345000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://bkk.hu/jegyek-es-berletek/arak/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "budapestgo-senior",
+   "name": "Budapest monthly pass (pensioner)",
+   "amountMinor": 333000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://bkk.hu/jegyek-es-berletek/arak/",
+   "checkedOn": "2026-12-28"
+  }
+ ]
 },
 {
  "serviceId": "mav",
@@ -952,7 +1356,63 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "mav-county",
+   "name": "County pass (30 days)",
+   "amountMinor": 945000,
+   "currency": "HUF",
+   "unit": "day",
+   "interval": 30,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.mavcsoport.hu/sites/default/files/upload/page/4985_2026_helykozi_menetdijtablazat_1._kiad_ervenyes_2026_02_01.pdf",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "mav-country",
+   "name": "Country pass (30 days)",
+   "amountMinor": 1890000,
+   "currency": "HUF",
+   "unit": "day",
+   "interval": 30,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.mavcsoport.hu/sites/default/files/upload/page/4985_2026_helykozi_menetdijtablazat_1._kiad_ervenyes_2026_02_01.pdf",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "mav-county-year",
+   "name": "County pass (yearly)",
+   "amountMinor": 11340000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.mavcsoport.hu/sites/default/files/upload/page/4985_2026_helykozi_menetdijtablazat_1._kiad_ervenyes_2026_02_01.pdf",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "mav-country-year",
+   "name": "Country pass (yearly)",
+   "amountMinor": 22680000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.mavcsoport.hu/sites/default/files/upload/page/4985_2026_helykozi_menetdijtablazat_1._kiad_ervenyes_2026_02_01.pdf",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "mav-start-klub-year",
+   "name": "START Klub card (yearly)",
+   "amountMinor": 3490000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/start-klub-kartya-felaron-utazhat",
+   "checkedOn": "2026-12-28"
+  }
+ ]
 },
 {
  "serviceId": "simple",
@@ -1043,7 +1503,63 @@
  "helpUrl": null,
  "steps": null,
  "stepsCheckedOn": null,
- "plans": []
+ "plans": [
+  {
+   "planId": "magyar-autoklub-standard",
+   "name": "Standard",
+   "amountMinor": 2590000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.autoklub.hu/klub/klubtagsagi-kategoriak/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "magyar-autoklub-standard-partner",
+   "name": "Standard partner",
+   "amountMinor": 1250000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.autoklub.hu/klub/klubtagsagi-kategoriak/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "magyar-autoklub-komfort",
+   "name": "Komfort",
+   "amountMinor": 3190000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.autoklub.hu/klub/klubtagsagi-kategoriak/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "magyar-autoklub-bonusz",
+   "name": "Bónusz",
+   "amountMinor": 650000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.autoklub.hu/klub/klubtagsagi-kategoriak/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "magyar-autoklub-youth",
+   "name": "Youth",
+   "amountMinor": 890000,
+   "currency": "HUF",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.autoklub.hu/klub/klubtagsagi-kategoriak/",
+   "checkedOn": "2026-12-28"
+  }
+ ]
 },
 {
  "serviceId": "adac",
@@ -1123,7 +1639,30 @@
   ]
  },
  "stepsCheckedOn": "2026-12-23",
- "plans": []
+ "plans": [
+  {
+   "planId": "apple-one-individual",
+   "name": "Individual",
+   "amountMinor": 459000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.apple.com/hu/apple-one/",
+   "checkedOn": "2026-12-28"
+  },
+  {
+   "planId": "apple-one-family",
+   "name": "Family",
+   "amountMinor": 629000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://www.apple.com/hu/apple-one/",
+   "checkedOn": "2026-12-28"
+  }
+ ]
 },
 {
  "serviceId": "meta-verified",

@@ -1,4 +1,4 @@
-{"schemaVersion": 1, "country": "HU", "updatedOn": "2026-12-28", "services": [
+{"schemaVersion": 1, "country": "HU", "updatedOn": "2026-12-23", "services": [
 {
  "serviceId": "icloud",
  "name": "iCloud+",
@@ -35,7 +35,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://support.apple.com/en-us/108047",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "icloud-200gb",
@@ -46,7 +46,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://support.apple.com/en-us/108047",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "icloud-2tb",
@@ -57,7 +57,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://support.apple.com/en-us/108047",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "icloud-6tb",
@@ -68,7 +68,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://support.apple.com/en-us/108047",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "icloud-12tb",
@@ -79,7 +79,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://support.apple.com/en-us/108047",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   }
  ]
 },
@@ -119,7 +119,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://one.google.com/intl/en_hu/about/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "google-one-standard",
@@ -130,7 +130,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://one.google.com/intl/en_hu/about/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   }
  ]
 },
@@ -173,7 +173,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://gemini.google/hu/subscriptions/?hl=hu",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "google-ai-pro",
@@ -184,7 +184,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://gemini.google/hu/subscriptions/?hl=hu",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "google-ai-ultra-5x",
@@ -195,7 +195,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://gemini.google/hu/subscriptions/?hl=hu",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "google-ai-ultra-20x",
@@ -206,7 +206,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://gemini.google/hu/subscriptions/?hl=hu",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   }
  ]
 },
@@ -275,7 +275,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/buy/compare-all-microsoft-365-products",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "microsoft-365-personal-yearly",
@@ -286,7 +286,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/buy/compare-all-microsoft-365-products",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "microsoft-365-family-monthly",
@@ -297,7 +297,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/buy/compare-all-microsoft-365-products",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "microsoft-365-family-yearly",
@@ -308,7 +308,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/buy/compare-all-microsoft-365-products",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "microsoft-365-premium-monthly",
@@ -319,7 +319,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/buy/compare-all-microsoft-365-products",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "microsoft-365-premium-yearly",
@@ -330,7 +330,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/buy/compare-all-microsoft-365-products",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   }
  ]
 },
@@ -539,7 +539,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "github-copilot-pro-plus",
@@ -550,7 +550,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "github-copilot-max",
@@ -561,7 +561,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://docs.github.com/en/copilot/concepts/billing-and-usage/individuals/billing",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   }
  ]
 },
@@ -588,7 +588,30 @@
   ]
  },
  "stepsCheckedOn": "2026-12-22",
- "plans": []
+ "plans": [
+  {
+   "planId": "1password-individual",
+   "name": "Individual",
+   "amountMinor": 439,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://1password.com/pricing/personal",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "1password-families",
+   "name": "Families",
+   "amountMinor": 699,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://1password.com/pricing/personal",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "nordvpn",
@@ -644,7 +667,74 @@
   ]
  },
  "stepsCheckedOn": "2026-12-22",
- "plans": []
+ "plans": [
+  {
+   "planId": "proton-mail-plus",
+   "name": "Mail Plus",
+   "amountMinor": 499,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://proton.me/support/proton-plans",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "proton-mail-plus-year",
+   "name": "Mail Plus (yearly)",
+   "amountMinor": 4788,
+   "currency": "EUR",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://proton.me/support/proton-plans",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "proton-unlimited",
+   "name": "Unlimited",
+   "amountMinor": 1299,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://proton.me/support/proton-plans",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "proton-unlimited-year",
+   "name": "Unlimited (yearly)",
+   "amountMinor": 11988,
+   "currency": "EUR",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://proton.me/support/proton-plans",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "proton-duo",
+   "name": "Duo",
+   "amountMinor": 1999,
+   "currency": "EUR",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://proton.me/support/proton-plans",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "proton-duo-year",
+   "name": "Duo (yearly)",
+   "amountMinor": 17988,
+   "currency": "EUR",
+   "unit": "year",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://proton.me/support/proton-plans",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "duolingo",
@@ -777,7 +867,74 @@
   ]
  },
  "stepsCheckedOn": "2026-12-22",
- "plans": []
+ "plans": [
+  {
+   "planId": "aycm-s",
+   "name": "S (Move)",
+   "amountMinor": 950000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://allyoucanmove.hu/tagsag/arlista/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "aycm-m",
+   "name": "M (Flow)",
+   "amountMinor": 1690000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://allyoucanmove.hu/tagsag/arlista/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "aycm-l",
+   "name": "L (Active)",
+   "amountMinor": 1890000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://allyoucanmove.hu/tagsag/arlista/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "aycm-xl",
+   "name": "XL (Explore)",
+   "amountMinor": 1990000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://allyoucanmove.hu/tagsag/arlista/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "aycm-xxl",
+   "name": "XXL (Plus)",
+   "amountMinor": 2590000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://allyoucanmove.hu/tagsag/arlista/",
+   "checkedOn": "2026-12-30"
+  },
+  {
+   "planId": "aycm-3xl",
+   "name": "3XL (Recovery)",
+   "amountMinor": 3990000,
+   "currency": "HUF",
+   "unit": "month",
+   "interval": 1,
+   "taxIncluded": null,
+   "sourceUrl": "https://allyoucanmove.hu/tagsag/arlista/",
+   "checkedOn": "2026-12-30"
+  }
+ ]
 },
 {
  "serviceId": "strava",
@@ -831,7 +988,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://bkk.hu/en/travel-information/bubi/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "mol-bubi-yearly",
@@ -842,7 +999,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://bkk.hu/en/travel-information/bubi/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "mol-bubi-monthly-budapestgo",
@@ -853,7 +1010,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://bkk.hu/en/travel-information/bubi/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "mol-bubi-yearly-budapestgo",
@@ -864,7 +1021,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://bkk.hu/en/travel-information/bubi/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   }
  ]
 },
@@ -904,7 +1061,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://explore.wolt.com/hu/hun/wolt-plus",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   },
   {
    "planId": "wolt-plus-yearly",
@@ -915,7 +1072,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://explore.wolt.com/hu/hun/wolt-plus",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   }
  ]
 },
@@ -1046,7 +1203,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.yettel.hu/yepp",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2026-12-23"
   }
  ]
 }
