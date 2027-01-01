@@ -1,4 +1,4 @@
-{"schemaVersion": 1, "country": "HU", "updatedOn": "2026-12-30", "services": [
+{"schemaVersion": 1, "country": "HU", "updatedOn": "2027-01-01", "services": [
 {
  "serviceId": "crunchyroll",
  "name": "Crunchyroll",
@@ -61,7 +61,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.cinego.hu/screens/info",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "cinego-year",
@@ -72,7 +72,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.cinego.hu/screens/info",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -98,7 +98,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://mubi.com/en/hu/memberships",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "mubi-year",
@@ -109,7 +109,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://mubi.com/en/hu/memberships",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "mubi-student",
@@ -120,7 +120,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://mubi.com/en/hu/memberships",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -334,7 +334,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://elofizetek.canalplus.com/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "canal-plus-now-extra",
@@ -345,7 +345,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://elofizetek.canalplus.com/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -590,7 +590,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.apple.com/hu/apple-arcade/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "apple-arcade-year",
@@ -601,7 +601,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.apple.com/hu/apple-arcade/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -656,7 +656,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://store.ubisoft.com/ie/ubisoftplus",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "ubisoft-plus-premium",
@@ -667,7 +667,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://store.ubisoft.com/ie/ubisoftplus",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "ubisoft-plus-classics-year",
@@ -678,7 +678,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://store.ubisoft.com/ie/ubisoftplus",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "ubisoft-plus-premium-year",
@@ -689,7 +689,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://store.ubisoft.com/ie/ubisoftplus",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -747,7 +747,7 @@
    "interval": 30,
    "taxIncluded": null,
    "sourceUrl": "https://eu.finalfantasyxiv.com/product/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "ffxiv-standard",
@@ -758,7 +758,7 @@
    "interval": 30,
    "taxIncluded": null,
    "sourceUrl": "https://eu.finalfantasyxiv.com/product/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "ffxiv-standard-90",
@@ -769,7 +769,7 @@
    "interval": 90,
    "taxIncluded": null,
    "sourceUrl": "https://eu.finalfantasyxiv.com/product/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "ffxiv-standard-180",
@@ -780,7 +780,7 @@
    "interval": 180,
    "taxIncluded": null,
    "sourceUrl": "https://eu.finalfantasyxiv.com/product/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -921,7 +921,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://voiz.hu/gyik",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -1007,7 +1007,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://profil.portfolio.hu/elofizetes/csomagok",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "portfolio-signature-ultra",
@@ -1018,7 +1018,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://profil.portfolio.hu/elofizetes/csomagok",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -1044,7 +1044,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.valaszonline.hu/tamogatas/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "valasz-online-beszelgess",
@@ -1055,7 +1055,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.valaszonline.hu/tamogatas/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -1113,7 +1113,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://magyarnarancs.hu/elofizetes",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "magyar-narancs-digital-year",
@@ -1124,7 +1124,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://magyarnarancs.hu/elofizetes",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "magyar-narancs-print-digital-year",
@@ -1135,7 +1135,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://magyarnarancs.hu/elofizetes",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -1161,7 +1161,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://extra.24.hu/elofizetes-csomagajanlatok",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "24-hu-csucs",
@@ -1172,7 +1172,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://extra.24.hu/elofizetes-csomagajanlatok",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "24-hu-alap-year",
@@ -1183,7 +1183,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://extra.24.hu/elofizetes-csomagajanlatok",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "24-hu-csucs-year",
@@ -1194,7 +1194,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://extra.24.hu/elofizetes-csomagajanlatok",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },

@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "country": "HU",
- "updatedOn": "2026-12-30",
+ "updatedOn": "2027-01-01",
  "services": [
   {
    "serviceId": "netflix",
@@ -38,7 +38,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://help.netflix.com/hu/node/24926/hu",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "netflix-standard",
@@ -49,7 +49,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://help.netflix.com/hu/node/24926/hu",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "netflix-premium",
@@ -60,7 +60,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://help.netflix.com/hu/node/24926/hu",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     }
    ]
   },
@@ -99,7 +99,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.hbomax.com/hu/hu",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "hbo-max-premium",
@@ -110,7 +110,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.hbomax.com/hu/hu",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "hbo-max-standard-year",
@@ -121,7 +121,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.hbomax.com/hu/hu",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "hbo-max-premium-year",
@@ -132,7 +132,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.hbomax.com/hu/hu",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     }
    ]
   },
@@ -239,7 +239,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.skyshowtime.com/hu/plans",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "skyshowtime-standard",
@@ -250,7 +250,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.skyshowtime.com/hu/plans",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "skyshowtime-premium",
@@ -261,7 +261,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.skyshowtime.com/hu/plans",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     }
    ]
   },
@@ -328,7 +328,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.apple.com/hu/apple-tv/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     }
    ]
   },
@@ -367,7 +367,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://rtl.hu/ugyfelszolgalat/elerheto-csomagjaink?tema=rtl-premium",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "rtl-plus-premium-year",
@@ -378,7 +378,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://rtl.hu/ugyfelszolgalat/elerheto-csomagjaink?tema=rtl-premium",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "rtl-plus-premium-ads",
@@ -389,7 +389,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://rtl.hu/ugyfelszolgalat/elerheto-csomagjaink?tema=rtl-premium",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "rtl-plus-premium-ads-year",
@@ -400,7 +400,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://rtl.hu/ugyfelszolgalat/elerheto-csomagjaink?tema=rtl-premium",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     }
    ]
   },
@@ -509,7 +509,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.spotify.com/hu/premium/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "spotify-student",
@@ -520,7 +520,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.spotify.com/hu/premium/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "spotify-duo",
@@ -531,7 +531,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.spotify.com/hu/premium/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "spotify-family-4",
@@ -542,7 +542,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.spotify.com/hu/premium/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "spotify-family-6",
@@ -553,7 +553,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.spotify.com/hu/premium/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     }
    ]
   },
@@ -590,7 +590,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.apple.com/hu/apple-music/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "apple-music-family",
@@ -601,7 +601,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.apple.com/hu/apple-music/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "apple-music-student",
@@ -612,7 +612,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.apple.com/hu/apple-music/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     }
    ]
   },
@@ -695,7 +695,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.xbox.com/hu-HU/xbox-game-pass",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "xbox-game-pass-premium",
@@ -706,7 +706,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.xbox.com/hu-HU/xbox-game-pass",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "xbox-game-pass-ultimate",
@@ -717,7 +717,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.xbox.com/hu-HU/xbox-game-pass",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "xbox-game-pass-pc",
@@ -728,7 +728,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.xbox.com/hu-HU/xbox-game-pass",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     }
    ]
   },
@@ -768,7 +768,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "playstation-plus-essential-3m",
@@ -779,7 +779,7 @@
      "interval": 3,
      "taxIncluded": null,
      "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "playstation-plus-essential-year",
@@ -790,7 +790,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "playstation-plus-extra",
@@ -801,7 +801,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "playstation-plus-extra-3m",
@@ -812,7 +812,7 @@
      "interval": 3,
      "taxIncluded": null,
      "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "playstation-plus-extra-year",
@@ -823,7 +823,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "playstation-plus-premium",
@@ -834,7 +834,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "playstation-plus-premium-3m",
@@ -845,7 +845,7 @@
      "interval": 3,
      "taxIncluded": null,
      "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "playstation-plus-premium-year",
@@ -856,7 +856,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.playstation.com/hu-hu/ps-plus/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     }
    ]
   },
@@ -978,7 +978,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.playstation.com/hu-hu/games/ea-play/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "ea-play-playstation-year",
@@ -989,7 +989,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.playstation.com/hu-hu/games/ea-play/",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     }
    ]
   },
@@ -1048,7 +1048,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.bookbeat.com/hu",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "bookbeat-standard",
@@ -1059,7 +1059,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.bookbeat.com/hu",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "bookbeat-premium",
@@ -1070,7 +1070,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://www.bookbeat.com/hu",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     }
    ]
   },
@@ -1157,7 +1157,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://magyarjeti.hu/kor/csomagok",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "444-kozosseg",
@@ -1168,7 +1168,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://magyarjeti.hu/kor/csomagok",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "444-belso-kor",
@@ -1179,7 +1179,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://magyarjeti.hu/kor/csomagok",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     }
    ]
   },
@@ -1257,7 +1257,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-plusz-6m",
@@ -1268,7 +1268,7 @@
      "interval": 6,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-plusz-year",
@@ -1279,7 +1279,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-print-3m",
@@ -1290,7 +1290,7 @@
      "interval": 3,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-print-6m",
@@ -1301,7 +1301,7 @@
      "interval": 6,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-print-year",
@@ -1312,7 +1312,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-pdf-3m",
@@ -1323,7 +1323,7 @@
      "interval": 3,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-pdf-6m",
@@ -1334,7 +1334,7 @@
      "interval": 6,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-pdf-year",
@@ -1345,7 +1345,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-pdf-plusz-3m",
@@ -1356,7 +1356,7 @@
      "interval": 3,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-pdf-plusz-6m",
@@ -1367,7 +1367,7 @@
      "interval": 6,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-pdf-plusz-year",
@@ -1378,7 +1378,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-print-plusz-3m",
@@ -1389,7 +1389,7 @@
      "interval": 3,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-print-plusz-6m",
@@ -1400,7 +1400,7 @@
      "interval": 6,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-print-plusz-year",
@@ -1411,7 +1411,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-print-pdf-3m",
@@ -1422,7 +1422,7 @@
      "interval": 3,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-print-pdf-6m",
@@ -1433,7 +1433,7 @@
      "interval": 6,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     },
     {
      "planId": "magyar-hang-print-pdf-year",
@@ -1444,7 +1444,7 @@
      "interval": 1,
      "taxIncluded": null,
      "sourceUrl": "https://hang.hu/elofizetes",
-     "checkedOn": "2026-12-28"
+     "checkedOn": "2027-01-01"
     }
    ]
   }

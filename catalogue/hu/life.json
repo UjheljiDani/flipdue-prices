@@ -1,4 +1,4 @@
-{"schemaVersion": 1, "country": "HU", "updatedOn": "2026-12-28", "services": [
+{"schemaVersion": 1, "country": "HU", "updatedOn": "2027-01-01", "services": [
 {
  "serviceId": "babbel",
  "name": "Babbel",
@@ -276,7 +276,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://support.zwift.com/en_us/pricing-and-billing-faq-HygeG0ybH7",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "zwift-yearly",
@@ -287,7 +287,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://support.zwift.com/en_us/pricing-and-billing-faq-HygeG0ybH7",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "zwift-plus",
@@ -298,7 +298,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://support.zwift.com/en_us/pricing-and-billing-faq-HygeG0ybH7",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "zwift-plus-yearly",
@@ -309,7 +309,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://support.zwift.com/en_us/pricing-and-billing-faq-HygeG0ybH7",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -383,7 +383,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://ouraring.com/membership",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "oura-yearly",
@@ -394,7 +394,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://ouraring.com/membership",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -556,7 +556,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://life1.hu/berletvasarlas-allee/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "life1-allee-3",
@@ -828,7 +828,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.yettel.hu/prime-tarifa",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "yettel-prime-xs",
@@ -839,7 +839,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.yettel.hu/prime-tarifa",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "yettel-prime-s",
@@ -850,7 +850,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.yettel.hu/prime-tarifa",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "yettel-prime-m",
@@ -861,7 +861,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.yettel.hu/prime-tarifa",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "yettel-prime-l",
@@ -872,7 +872,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.yettel.hu/prime-tarifa",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "yettel-prime-xxl",
@@ -883,7 +883,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.yettel.hu/prime-tarifa",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -911,7 +911,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.one.hu/mobilszolgaltatasok/mobil-elofizetes",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "one-hu-m",
@@ -922,7 +922,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.one.hu/mobilszolgaltatasok/mobil-elofizetes",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "one-hu-z",
@@ -933,7 +933,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.one.hu/mobilszolgaltatasok/mobil-elofizetes",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "one-hu-l",
@@ -944,7 +944,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.one.hu/mobilszolgaltatasok/mobil-elofizetes",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "one-hu-xl",
@@ -955,7 +955,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.one.hu/mobilszolgaltatasok/mobil-elofizetes",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "one-hu-xxl",
@@ -966,7 +966,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.one.hu/mobilszolgaltatasok/mobil-elofizetes",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -1293,7 +1293,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://bkk.hu/jegyek-es-berletek/arak/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "budapestgo-quarterly",
@@ -1304,7 +1304,7 @@
    "interval": 3,
    "taxIncluded": null,
    "sourceUrl": "https://bkk.hu/jegyek-es-berletek/arak/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "budapestgo-yearly",
@@ -1315,7 +1315,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://bkk.hu/jegyek-es-berletek/arak/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "budapestgo-student",
@@ -1326,7 +1326,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://bkk.hu/jegyek-es-berletek/arak/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "budapestgo-senior",
@@ -1337,7 +1337,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://bkk.hu/jegyek-es-berletek/arak/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -1557,7 +1557,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.autoklub.hu/klub/klubtagsagi-kategoriak/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -1649,7 +1649,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.apple.com/hu/apple-one/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "apple-one-family",
@@ -1660,7 +1660,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.apple.com/hu/apple-one/",
-   "checkedOn": "2026-12-28"
+   "checkedOn": "2027-01-01"
   }
  ]
 },

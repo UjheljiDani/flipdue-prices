@@ -1,4 +1,4 @@
-{"schemaVersion": 1, "country": "HU", "updatedOn": "2026-12-30", "services": [
+{"schemaVersion": 1, "country": "HU", "updatedOn": "2027-01-01", "services": [
 {
  "serviceId": "microsoft-copilot",
  "name": "Microsoft Copilot",
@@ -23,7 +23,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.microsoft.com/hu-hu/copilot",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -110,7 +110,7 @@
    "interval": 1,
    "taxIncluded": false,
    "sourceUrl": "https://elevenlabs.io/pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "elevenlabs-starter-year",
@@ -121,7 +121,7 @@
    "interval": 1,
    "taxIncluded": false,
    "sourceUrl": "https://elevenlabs.io/pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "elevenlabs-creator",
@@ -132,7 +132,7 @@
    "interval": 1,
    "taxIncluded": false,
    "sourceUrl": "https://elevenlabs.io/pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "elevenlabs-creator-year",
@@ -143,7 +143,7 @@
    "interval": 1,
    "taxIncluded": false,
    "sourceUrl": "https://elevenlabs.io/pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "elevenlabs-pro",
@@ -154,7 +154,7 @@
    "interval": 1,
    "taxIncluded": false,
    "sourceUrl": "https://elevenlabs.io/pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "elevenlabs-pro-year",
@@ -165,7 +165,7 @@
    "interval": 1,
    "taxIncluded": false,
    "sourceUrl": "https://elevenlabs.io/pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -406,7 +406,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.shopify.com/hu/pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "shopify-grow",
@@ -417,7 +417,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.shopify.com/hu/pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "shopify-advanced",
@@ -428,7 +428,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.shopify.com/hu/pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -498,7 +498,7 @@
    "interval": 1,
    "taxIncluded": false,
    "sourceUrl": "https://www.billingo.hu/arak",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "billingo-standard-year",
@@ -509,7 +509,7 @@
    "interval": 1,
    "taxIncluded": false,
    "sourceUrl": "https://www.billingo.hu/arak",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "billingo-pro-year",
@@ -520,7 +520,7 @@
    "interval": 1,
    "taxIncluded": false,
    "sourceUrl": "https://www.billingo.hu/arak",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "billingo-business-year",
@@ -531,7 +531,7 @@
    "interval": 1,
    "taxIncluded": false,
    "sourceUrl": "https://www.billingo.hu/arak",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -559,7 +559,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://www.szamlazz.hu/csomagok-es-arak",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "szamlazz-hu-start-year",
@@ -570,7 +570,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://www.szamlazz.hu/csomagok-es-arak",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "szamlazz-hu-digital",
@@ -581,7 +581,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://www.szamlazz.hu/csomagok-es-arak",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "szamlazz-hu-digital-year",
@@ -592,7 +592,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://www.szamlazz.hu/csomagok-es-arak",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "szamlazz-hu-profi",
@@ -603,7 +603,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://www.szamlazz.hu/csomagok-es-arak",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "szamlazz-hu-profi-year",
@@ -614,7 +614,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://www.szamlazz.hu/csomagok-es-arak",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -775,7 +775,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://obsidian.md/pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "obsidian-publish",
@@ -786,7 +786,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://obsidian.md/pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -907,7 +907,7 @@
    "interval": 1,
    "taxIncluded": false,
    "sourceUrl": "https://bitwarden.com/pricing/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "bitwarden-families-year",
@@ -918,7 +918,7 @@
    "interval": 1,
    "taxIncluded": false,
    "sourceUrl": "https://bitwarden.com/pricing/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -990,7 +990,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://mullvad.net/en/pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -1018,7 +1018,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.eset.com/hu/otthoni/csomagok/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "eset-essential-3",
@@ -1029,7 +1029,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.eset.com/hu/otthoni/csomagok/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "eset-premium-1",
@@ -1040,7 +1040,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.eset.com/hu/otthoni/csomagok/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "eset-premium-3",
@@ -1051,7 +1051,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.eset.com/hu/otthoni/csomagok/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "eset-ultimate-5",
@@ -1062,7 +1062,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.eset.com/hu/otthoni/csomagok/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -1179,7 +1179,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.avast.com/hu-hu/store",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "avast-premium-security-10",
@@ -1190,7 +1190,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.avast.com/hu-hu/store",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "avast-ultimate",
@@ -1201,7 +1201,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.avast.com/hu-hu/store",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "avast-ultimate-10",
@@ -1212,7 +1212,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.avast.com/hu-hu/store",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -1329,7 +1329,7 @@
    "interval": 1,
    "taxIncluded": false,
    "sourceUrl": "https://www.ynab.com/pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "ynab-yearly",
@@ -1340,7 +1340,7 @@
    "interval": 1,
    "taxIncluded": false,
    "sourceUrl": "https://www.ynab.com/pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -1440,7 +1440,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://www.fastmail.com/pricing/hu/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "fastmail-individual-year",
@@ -1451,7 +1451,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://www.fastmail.com/pricing/hu/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "fastmail-duo",
@@ -1462,7 +1462,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://www.fastmail.com/pricing/hu/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "fastmail-duo-year",
@@ -1473,7 +1473,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://www.fastmail.com/pricing/hu/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "fastmail-family",
@@ -1484,7 +1484,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://www.fastmail.com/pricing/hu/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "fastmail-family-year",
@@ -1495,7 +1495,7 @@
    "interval": 1,
    "taxIncluded": true,
    "sourceUrl": "https://www.fastmail.com/pricing/hu/",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
@@ -1603,7 +1603,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/onedrive/onedrive-plans-and-pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   },
   {
    "planId": "onedrive-basic-year",
@@ -1614,7 +1614,7 @@
    "interval": 1,
    "taxIncluded": null,
    "sourceUrl": "https://www.microsoft.com/hu-hu/microsoft-365/onedrive/onedrive-plans-and-pricing",
-   "checkedOn": "2026-12-30"
+   "checkedOn": "2027-01-01"
   }
  ]
 },
